@@ -107,6 +107,12 @@
   .opt .tag { font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; color: var(--gold); }
   .opt strong { display: block; font-size: 1.15rem; line-height: 1.35; margin-top: 2px; }
   .opt p { margin: 6px 0 0; color: var(--ink-soft); font-size: 1.02rem; }
+  .svbox { margin: 18px 0 0; }
+  .svbox figcaption { font-size: 1.02rem; color: var(--ink-soft); margin-bottom: 8px; text-align: center; }
+  .svbox figcaption b { color: var(--ink); }
+  .sv { display: block; width: 100%; height: 240px; border: 0; border-radius: 12px; background: #efe7d8; }
+  .opt .sv { height: 200px; margin-top: 4px; }
+  .svcap { margin: 12px 0 6px !important; font-size: .9rem !important; }
   .gmap { display: block; width: 100%; height: 190px; border: 0; border-radius: 10px; margin-top: 10px; background: #efe7d8; }
   .btn.sm { padding: 10px 16px; font-size: .74rem; margin-top: 10px; width: 100%; }
   .tip { margin: 16px 0 0; font-size: 1.02rem; color: var(--ink-soft); }
@@ -242,59 +248,60 @@
         <p class="addr" id="addr">227 Nguyễn Văn Cừ, phường Chợ Quán, TP. Hồ Chí Minh</p>
       </div>
 
-      <svg class="map" viewBox="0 0 440 450" role="img" aria-label="Sơ đồ theo tỉ lệ gần đúng: cầu đi bộ nằm ngang trường Lê Hồng Phong; Trường Đại học Khoa học Tự nhiên ở phía nam Lê Hồng Phong, cùng bên đường Nguyễn Văn Cừ; TTTM Nowzone ở bên kia đường, phía bắc, cách cầu đi bộ khoảng 150 mét">
-        <rect width="440" height="450" fill="#f4eee2"/>
-        <!-- Nguyen Van Cu, north at top -->
-        <rect x="250" y="0" width="58" height="450" fill="#ffffff"/>
-        <line x1="279" y1="0" x2="279" y2="450" stroke="#d9cdb6" stroke-width="2" stroke-dasharray="10 8"/>
+      <svg class="map" viewBox="0 0 440 420" role="img" aria-label="Sơ đồ: TTTM Nowzone nằm đối diện trường Lê Hồng Phong, nối bằng cầu đi bộ qua đường Nguyễn Văn Cừ; Trường Đại học Khoa học Tự nhiên ở phía nam Lê Hồng Phong, cùng bên đường">
+        <rect width="440" height="420" fill="#f4eee2"/>
+        <rect x="250" y="0" width="58" height="420" fill="#ffffff"/>
+        <line x1="279" y1="0" x2="279" y2="420" stroke="#d9cdb6" stroke-width="2" stroke-dasharray="10 8"/>
         <text x="290" y="300" transform="rotate(90 290 300)" font-family="Quicksand, sans-serif" font-size="16" font-weight="700" fill="#111111" text-anchor="middle" letter-spacing=".5">Nguyễn Văn Cừ</text>
-        <!-- An Duong Vuong -->
-        <path d="M0 440 L250 404 L250 428 L0 464 Z" fill="#ffffff"/>
-        <text x="110" y="440" transform="rotate(-8 110 440)" font-family="Quicksand, sans-serif" font-size="11" fill="#5b6a86" text-anchor="middle">An Dương Vương</text>
+        <path d="M0 410 L250 376 L250 400 L0 434 Z" fill="#ffffff"/>
+        <text x="110" y="410" transform="rotate(-8 110 410)" font-family="Quicksand, sans-serif" font-size="11" fill="#5b6a86" text-anchor="middle">An Dương Vương</text>
 
-        <!-- West side, north to south -->
-        <rect x="14" y="112" width="228" height="104" rx="10" fill="#ebe3d3"/>
-        <text x="28" y="136" font-family="Quicksand, sans-serif" font-size="12" font-weight="700" fill="#1c2c4c">THPT chuyên Lê Hồng Phong</text>
-        <rect x="140" y="160" width="92" height="34" rx="8" fill="#1c2c4c"/>
-        <text x="186" y="182" font-family="Quicksand, sans-serif" font-size="13" font-weight="700" fill="#fdfaf3" text-anchor="middle">Nhà xe 1</text>
+        <!-- West side -->
+        <rect x="14" y="104" width="228" height="90" rx="10" fill="#ebe3d3"/>
+        <text x="28" y="128" font-family="Quicksand, sans-serif" font-size="12" font-weight="700" fill="#1c2c4c">THPT chuyên Lê Hồng Phong</text>
+        <rect x="140" y="146" width="92" height="34" rx="8" fill="#1c2c4c"/>
+        <text x="186" y="168" font-family="Quicksand, sans-serif" font-size="13" font-weight="700" fill="#fdfaf3" text-anchor="middle">Nhà xe 1</text>
 
-        <rect x="14" y="224" width="228" height="126" rx="10" fill="#dfe7f3"/>
-        <text x="28" y="250" font-family="Playfair Display, serif" font-size="14" font-weight="700" fill="#1c2c4c">Trường Đại học</text>
-        <text x="28" y="268" font-family="Playfair Display, serif" font-size="14" font-weight="700" fill="#1c2c4c">Khoa học Tự nhiên</text>
-        <text x="28" y="286" font-family="Quicksand, sans-serif" font-size="11" fill="#5b6a86">Khu chụp ảnh tốt nghiệp</text>
-        <image href="https://hcmus.edu.vn/wp-content/uploads/2023/04/Logo-chinh-e1681638380305.png" x="24" y="294" width="64" height="52" preserveAspectRatio="xMidYMid meet"/>
-        <rect x="240" y="272" width="10" height="34" rx="2" fill="#b88a55"/>
-        <g transform="translate(226 264)">
+        <rect x="14" y="202" width="228" height="124" rx="10" fill="#dfe7f3"/>
+        <text x="28" y="226" font-family="Playfair Display, serif" font-size="14" font-weight="700" fill="#1c2c4c">Trường Đại học</text>
+        <text x="28" y="244" font-family="Playfair Display, serif" font-size="14" font-weight="700" fill="#1c2c4c">Khoa học Tự nhiên</text>
+        <text x="28" y="262" font-family="Quicksand, sans-serif" font-size="11" fill="#5b6a86">Khu chụp ảnh tốt nghiệp</text>
+        <image href="https://hcmus.edu.vn/wp-content/uploads/2023/04/Logo-chinh-e1681638380305.png" x="24" y="268" width="64" height="52" preserveAspectRatio="xMidYMid meet"/>
+        <rect x="240" y="232" width="10" height="34" rx="2" fill="#b88a55"/>
+        <g transform="translate(226 224)">
           <path d="M0 28 C -12 14 -12 1 0 -3 C 12 1 12 14 0 28 Z" fill="#c24b3a"/>
           <circle cx="0" cy="8" r="4" fill="#ffffff"/>
         </g>
-        <text x="232" y="322" font-family="Quicksand, sans-serif" font-size="11" font-weight="700" fill="#1c2c4c" text-anchor="end">Cổng trường</text>
+        <text x="232" y="282" font-family="Quicksand, sans-serif" font-size="11" font-weight="700" fill="#1c2c4c" text-anchor="end">Cổng trường</text>
 
-        <rect x="14" y="358" width="228" height="38" rx="8" fill="#ebe3d3"/>
-        <text x="28" y="382" font-family="Quicksand, sans-serif" font-size="11" fill="#5b6a86">Trường Đại học Sư phạm TP.HCM</text>
+        <rect x="14" y="334" width="228" height="36" rx="8" fill="#ebe3d3"/>
+        <text x="28" y="357" font-family="Quicksand, sans-serif" font-size="11" fill="#5b6a86">Trường Đại học Sư phạm TP.HCM</text>
 
         <!-- East side -->
-        <rect x="318" y="14" width="110" height="62" rx="10" fill="#ebe3d3"/>
-        <text x="373" y="34" font-family="Quicksand, sans-serif" font-size="12" font-weight="700" fill="#1c2c4c" text-anchor="middle">TTTM Nowzone</text>
-        <rect x="329" y="42" width="88" height="26" rx="7" fill="none" stroke="#1c2c4c" stroke-width="1.6"/>
-        <text x="373" y="60" font-family="Quicksand, sans-serif" font-size="12" font-weight="700" fill="#1c2c4c" text-anchor="middle">Nhà xe 2</text>
-        <rect x="318" y="84" width="110" height="70" rx="10" fill="#efe8da"/>
-        <text x="373" y="123" font-family="Quicksand, sans-serif" font-size="11" fill="#5b6a86" text-anchor="middle">KS Nikko Saigon</text>
+        <rect x="318" y="14" width="110" height="80" rx="10" fill="#efe8da"/>
+        <text x="373" y="58" font-family="Quicksand, sans-serif" font-size="11" fill="#5b6a86" text-anchor="middle">KS Nikko Saigon</text>
+        <rect x="318" y="104" width="110" height="112" rx="10" fill="#ebe3d3"/>
+        <text x="373" y="128" font-family="Quicksand, sans-serif" font-size="12" font-weight="700" fill="#1c2c4c" text-anchor="middle">TTTM Nowzone</text>
+        <rect x="327" y="140" width="92" height="30" rx="7" fill="none" stroke="#1c2c4c" stroke-width="1.6"/>
+        <text x="373" y="160" font-family="Quicksand, sans-serif" font-size="13" font-weight="700" fill="#1c2c4c" text-anchor="middle">Nhà xe 2</text>
 
-        <!-- Footbridge, level with Le Hong Phong -->
-        <rect x="242" y="164" width="78" height="13" rx="3" fill="#6f93cf"/>
+        <!-- Footbridge between Nowzone and Le Hong Phong -->
+        <rect x="242" y="182" width="78" height="13" rx="3" fill="#6f93cf"/>
         <g stroke="#ffffff" stroke-width="1.5">
-          <line x1="254" y1="164" x2="254" y2="177"/><line x1="266" y1="164" x2="266" y2="177"/><line x1="278" y1="164" x2="278" y2="177"/><line x1="290" y1="164" x2="290" y2="177"/><line x1="302" y1="164" x2="302" y2="177"/>
+          <line x1="254" y1="182" x2="254" y2="195"/><line x1="266" y1="182" x2="266" y2="195"/><line x1="278" y1="182" x2="278" y2="195"/><line x1="290" y1="182" x2="290" y2="195"/><line x1="302" y1="182" x2="302" y2="195"/>
         </g>
-        <text x="373" y="190" font-family="Quicksand, sans-serif" font-size="11" font-weight="700" fill="#1c2c4c" text-anchor="middle">Cầu đi bộ</text>
+        <text x="373" y="204" font-family="Quicksand, sans-serif" font-size="11" font-weight="700" fill="#1c2c4c" text-anchor="middle">Cầu đi bộ ↙</text>
 
         <!-- Walking routes -->
-        <path d="M232 192 C 244 210 245 246 245 270" stroke="#b88a55" stroke-width="2.5" fill="none" stroke-dasharray="2 6" stroke-linecap="round"/>
-        <path d="M322 70 C 314 100 314 140 320 168" stroke="#b88a55" stroke-width="2.5" fill="none" stroke-dasharray="2 6" stroke-linecap="round"/>
-        <path d="M244 178 C 246 200 246 240 246 268" stroke="#b88a55" stroke-width="2.5" fill="none" stroke-dasharray="2 6" stroke-linecap="round" opacity=".6"/>
-
+        <path d="M232 178 C 244 192 245 210 245 230" stroke="#b88a55" stroke-width="2.5" fill="none" stroke-dasharray="2 6" stroke-linecap="round"/>
+        <path d="M340 170 C 336 178 330 184 322 188" stroke="#b88a55" stroke-width="2.5" fill="none" stroke-dasharray="2 6" stroke-linecap="round"/>
+        <text x="318" y="408" font-family="Quicksand, sans-serif" font-size="10" fill="#5b6a86">··· đường đi bộ</text>
       </svg>
 
+      <figure class="svbox">
+        <figcaption><b>Cổng trường</b> nhìn từ đường Nguyễn Văn Cừ. Tới đây thì gọi mình nhé.</figcaption>
+        <iframe class="sv" title="Street View: cổng Trường Đại học Khoa học Tự nhiên" src="https://maps.google.com/maps?layer=c&amp;cbll=10.76284,106.68262&amp;cbp=11,250,0,0,0&amp;source=embed&amp;output=svembed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </figure>
       <div class="actions">
         <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Tr%C6%B0%E1%BB%9Dng%20%C4%90%E1%BA%A1i%20h%E1%BB%8Dc%20Khoa%20h%E1%BB%8Dc%20T%E1%BB%B1%20nhi%C3%AAn%20227%20Nguy%E1%BB%85n%20V%C4%83n%20C%E1%BB%AB" target="_blank" rel="noopener">Mở Google Maps</a>
         <button class="btn ghost" type="button" data-copy="#addr">Chép địa chỉ</button>
@@ -306,14 +313,16 @@
           <span class="tag">Nhà xe 1 · Nên gửi ở đây</span>
           <strong>Nhà xe trường THPT chuyên Lê Hồng Phong</strong>
           <p>Cách trường mình khoảng 50 m. Gửi xe xong, đi bộ tới cổng trường.</p>
-        <iframe class="gmap" title="Bản đồ: Trường THPT chuyên Lê Hồng Phong, 235 Nguyễn Văn Cừ, TP. Hồ Chí Minh" src="https://maps.google.com/maps?q=Tr%C6%B0%E1%BB%9Dng%20THPT%20chuy%C3%AAn%20L%C3%AA%20H%E1%BB%93ng%20Phong%2C%20235%20Nguy%E1%BB%85n%20V%C4%83n%20C%E1%BB%AB%2C%20TP.%20H%E1%BB%93%20Ch%C3%AD%20Minh&amp;z=17&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <p class="svcap">Trường Lê Hồng Phong nhìn từ đường (kéo để xoay):</p>
+        <iframe class="sv" title="Street View: trường Lê Hồng Phong" src="https://maps.google.com/maps?layer=c&amp;cbll=10.76385,106.68232&amp;cbp=11,250,0,0,0&amp;source=embed&amp;output=svembed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
         <a class="btn ghost sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=Tr%C6%B0%E1%BB%9Dng%20THPT%20chuy%C3%AAn%20L%C3%AA%20H%E1%BB%93ng%20Phong%2C%20235%20Nguy%E1%BB%85n%20V%C4%83n%20C%E1%BB%AB%2C%20TP.%20H%E1%BB%93%20Ch%C3%AD%20Minh" target="_blank" rel="noopener">Chỉ đường tới đây</a>
         </div>
         <div class="opt">
           <span class="tag">Nhà xe 2 · Nếu nhà xe 1 đã đông</span>
           <strong>Nhà xe TTTM Nowzone, đối diện trường Lê Hồng Phong</strong>
           <p>Nếu nhà xe Lê Hồng Phong hết chỗ, bạn chạy qua bên kia đường: ngay đối diện Lê Hồng Phong là TTTM Nowzone. Gửi xe ở Nowzone xong, bạn đi cầu đi bộ băng qua đường Nguyễn Văn Cừ là về lại phía trường mình.</p>
-        <iframe class="gmap" title="Bản đồ: Nowzone, 235 Nguyễn Văn Cừ, Quận 1, TP. Hồ Chí Minh" src="https://maps.google.com/maps?q=Nowzone%2C%20235%20Nguy%E1%BB%85n%20V%C4%83n%20C%E1%BB%AB%2C%20Qu%E1%BA%ADn%201%2C%20TP.%20H%E1%BB%93%20Ch%C3%AD%20Minh&amp;z=17&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <p class="svcap">Nowzone và chân cầu đi bộ (kéo để xoay):</p>
+        <iframe class="sv" title="Street View: TTTM Nowzone và cầu đi bộ" src="https://maps.google.com/maps?layer=c&amp;cbll=10.76376,106.68245&amp;cbp=11,70,0,0,0&amp;source=embed&amp;output=svembed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
         <a class="btn ghost sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=Nowzone%2C%20235%20Nguy%E1%BB%85n%20V%C4%83n%20C%E1%BB%AB%2C%20Qu%E1%BA%ADn%201%2C%20TP.%20H%E1%BB%93%20Ch%C3%AD%20Minh" target="_blank" rel="noopener">Chỉ đường tới đây</a>
         </div>
       </div>
