@@ -78,8 +78,8 @@
   .cal .d { height: 34px; display: grid; place-items: center; position: relative; }
   .cal .d.past { color: #b7b0a3; }
   .cal .d.on { color: #fff; font-weight: 700; }
-  .cal .d.on svg { position: absolute; width: 38px; height: 36px; inset: 0; margin: auto; z-index: 0; animation: beat 1.6s ease-in-out infinite; filter: drop-shadow(0 3px 4px rgba(28,44,76,.3)); }
-  .cal .d.on span { position: relative; z-index: 1; font-size: .95rem; }
+  .cal .d.on svg { position: absolute; width: 42px; height: 42px; inset: 0; margin: auto; z-index: 0; filter: drop-shadow(0 4px 6px rgba(28,44,76,.3)); }
+  .cal .d.on span { position: relative; z-index: 1; font-size: 1.05rem; color: #fff; }
   .cal .note { text-align: center; margin: 12px 0 0; font-family: var(--f-script); color: var(--ink); font-size: 1.6rem; }
   @keyframes beat { 0%, 100% { transform: scale(1); } 15% { transform: scale(1.12); } 30% { transform: scale(1); } 45% { transform: scale(1.08); } }
 
@@ -149,8 +149,10 @@
       <path d="M26 3 C 25 9 20 13 15 11 C 11 9 12 4 16 5" stroke="currentColor" stroke-width="1.1" fill="none"/>
       <circle cx="10" cy="10" r="1.8" fill="currentColor"/>
     </symbol>
-    <symbol id="heart" viewBox="0 0 34 32">
-      <path d="M17 30 C 6 22 1 16 1 10 C 1 5 5 1 10 1 C 13 1 15.5 3 17 5.5 C 18.5 3 21 1 24 1 C 29 1 33 5 33 10 C 33 16 28 22 17 30 Z" fill="#1c2c4c"/>
+    <symbol id="heart" viewBox="0 0 40 40">
+      <circle cx="20" cy="20" r="18.5" fill="none" stroke="#c9a46a" stroke-width="1.6"/>
+      <circle cx="20" cy="20" r="15" fill="#1c2c4c"/>
+      <path d="M33 2.5 L34.6 6.4 L38.8 6.7 L35.6 9.4 L36.6 13.5 L33 11.3 L29.4 13.5 L30.4 9.4 L27.2 6.7 L31.4 6.4 Z" fill="#c9a46a"/>
     </symbol>
   </defs>
 </svg>
@@ -322,7 +324,7 @@
     for (let d = 1; d <= days; d++) {
       const past = new Date(y, m, d, 23, 59) < today && d !== day;
       html += d === day
-        ? '<div class="d on"><svg viewBox="0 0 34 32" aria-hidden="true"><use href="#heart"/></svg><span>' + d + '</span></div>'
+        ? '<div class="d on"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#heart"/></svg><span>' + d + '</span></div>'
         : '<div class="d' + (past ? ' past' : '') + '">' + d + '</div>';
     }
     grid.innerHTML = html;
