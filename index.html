@@ -8,7 +8,7 @@
 <title>Thiệp Tốt Nghiệp Thành Thái</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Dancing+Script:wght@500;600&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Great+Vibes&family=Quicksand:wght@400;500;600;700&family=Nunito:wght@600;700&display=swap">
 <style>
   /* Layout: phone-width cream invitation card centered on a navy page.
      Order: ribbon header -> date/time -> month calendar -> place & parking -> countdown -> contact */
@@ -22,8 +22,9 @@
     --rule: #e6dccb;          /* borders */
     --blue: #6f93cf;          /* ribbon blue */
     --f-display: "Playfair Display", "Times New Roman", serif;
-    --f-script: "Dancing Script", "Brush Script MT", cursive;
-    --f-body: "Be Vietnam Pro", "Segoe UI", system-ui, sans-serif;
+    --f-script: "Great Vibes", "Brush Script MT", cursive;
+    --f-body: "Quicksand", "Segoe UI", system-ui, sans-serif;
+    --f-button: "Nunito", "Segoe UI", system-ui, sans-serif;
     color-scheme: light;
   }
   * { box-sizing: border-box; }
@@ -40,13 +41,11 @@
   }
 
   /* ---------- Header band ---------- */
-  .top { position: relative; background: var(--card-top); text-align: center; padding: 120px 20px 44px; }
-  .top .ribbon { position: absolute; inset: 0 0 auto 0; width: 100%; height: auto; pointer-events: none; }
-  .script { font-family: var(--f-script); color: var(--gold); font-size: 1.75rem; line-height: 1.15; }
-  .script.small { font-size: 1.25rem; }
+  .top { position: relative; background: var(--card-top); text-align: center; padding: 48px 20px 40px; border-bottom: 1px solid var(--rule); }
+  .script { font-family: var(--f-script); color: var(--gold); font-size: 2.1rem; line-height: 1.1; }
+  .script.small { font-size: 1.6rem; }
   .event { font-family: var(--f-display); font-weight: 600; font-size: 1.85rem; letter-spacing: .02em; text-transform: uppercase; line-height: 1.2; }
   .name { font-family: var(--f-display); font-weight: 700; font-size: clamp(2.3rem, 11vw, 3.1rem); letter-spacing: .05em; text-transform: uppercase; line-height: 1.1; margin-top: 18px; text-wrap: balance; }
-  .cap { position: absolute; left: 14px; bottom: 6px; width: 70px; height: auto; }
 
   /* ---------- Sections ---------- */
   .body { padding: 34px 22px 36px; display: grid; gap: 40px; }
@@ -59,14 +58,30 @@
   .when .big { font-weight: 700; font-size: 1.6rem; line-height: 1.15; font-variant-numeric: tabular-nums; }
   .when .mid { font-weight: 500; font-size: 1.15rem; }
 
-  .cal { border: 1px solid var(--rule); border-radius: 16px; padding: 0 14px 14px; width: 100%; max-width: 340px; margin: 0 auto; }
-  .cal h3 { margin: 0; text-align: center; font-weight: 600; font-size: 1.2rem; padding: 16px 0 12px; border-bottom: 2px solid var(--ink); }
-  .cal .grid { display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; row-gap: 8px; margin-top: 12px; font-size: .9rem; color: var(--ink-soft); }
-  .cal .dow { color: var(--gold); font-weight: 600; font-size: .78rem; }
-  .cal .d { height: 32px; display: grid; place-items: center; position: relative; }
+  .cal {
+    position: relative; width: 100%; max-width: 350px; margin: 14px auto 0; padding: 26px 16px 18px;
+    background: linear-gradient(180deg, #fffdf8, #f9f2e5); border: 1px solid #d9c6a5; border-radius: 20px;
+    box-shadow: 0 0 0 5px var(--card), 0 0 0 6px #e6d6ba, 0 14px 30px rgba(28,44,76,.10);
+  }
+  .cal .corner { position: absolute; width: 38px; height: 38px; color: #c9a46a; }
+  .cal .corner.tl { top: 8px; left: 8px; }
+  .cal .corner.tr { top: 8px; right: 8px; transform: scaleX(-1); }
+  .cal .corner.bl { bottom: 8px; left: 8px; transform: scaleY(-1); }
+  .cal .corner.br { bottom: 8px; right: 8px; transform: scale(-1,-1); }
+  .cal h3 { margin: 0; text-align: center; font-weight: 700; font-family: var(--f-display); font-size: 1.5rem; line-height: 1.1; }
+  .cal h3 small { display: block; font-family: var(--f-script); color: var(--gold); font-size: 1.7rem; font-weight: 400; }
+  .cal .rule { display: flex; align-items: center; gap: 8px; margin: 10px 24px 4px; color: #c9a46a; }
+  .cal .rule::before, .cal .rule::after { content: ""; flex: 1; height: 1px; background: currentColor; }
+  .cal .grid { display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; row-gap: 6px; margin-top: 8px; font-size: .92rem; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .cal .dow { color: var(--gold); font-weight: 600; font-size: .74rem; letter-spacing: .06em; padding-bottom: 4px; }
+  .cal .grid > :nth-child(7n) { color: var(--gold); }
+  .cal .d { height: 34px; display: grid; place-items: center; position: relative; }
+  .cal .d.past { color: #b7b0a3; }
   .cal .d.on { color: #fff; font-weight: 700; }
-  .cal .d.on svg { position: absolute; width: 34px; height: 32px; inset: 0; margin: auto; z-index: 0; }
-  .cal .d.on span { position: relative; z-index: 1; }
+  .cal .d.on svg { position: absolute; width: 38px; height: 36px; inset: 0; margin: auto; z-index: 0; animation: beat 1.6s ease-in-out infinite; filter: drop-shadow(0 3px 4px rgba(28,44,76,.3)); }
+  .cal .d.on span { position: relative; z-index: 1; font-size: .95rem; }
+  .cal .note { text-align: center; margin: 12px 0 0; font-family: var(--f-script); color: var(--ink); font-size: 1.6rem; }
+  @keyframes beat { 0%, 100% { transform: scale(1); } 15% { transform: scale(1.12); } 30% { transform: scale(1); } 45% { transform: scale(1.08); } }
 
   h2 { font-family: var(--f-display); font-weight: 700; font-size: 1.45rem; margin: 2px 0 0; text-wrap: balance; }
   .addr { color: var(--ink-soft); margin: 0; }
@@ -74,7 +89,7 @@
   .map-note { font-size: .74rem; color: var(--ink-soft); margin-top: 6px; text-align: center; }
   .btn {
     display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-    font: 600 .8rem/1 var(--f-body); letter-spacing: .08em; text-transform: uppercase;
+    font: 700 .8rem/1 var(--f-button); letter-spacing: .08em; text-transform: uppercase;
     padding: 13px 20px; border-radius: 999px; border: 1.5px solid var(--ink);
     background: var(--ink); color: var(--card); cursor: pointer; text-decoration: none;
   }
@@ -89,6 +104,8 @@
   .opt .tag { font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; color: var(--gold); }
   .opt strong { display: block; }
   .opt p { margin: 3px 0 0; color: var(--ink-soft); font-size: .92rem; }
+  .gmap { display: block; width: 100%; height: 190px; border: 0; border-radius: 10px; margin-top: 10px; background: #efe7d8; }
+  .btn.sm { padding: 10px 16px; font-size: .74rem; margin-top: 10px; width: 100%; }
   .tip { margin: 14px 0 0; font-size: .92rem; color: var(--ink-soft); }
   .tip b { color: var(--ink); }
 
@@ -106,8 +123,8 @@
     display: grid; place-items: center; transition: opacity .6s ease, transform .6s ease;
   }
   .cover.gone { opacity: 0; transform: scale(1.03); pointer-events: none; }
-  .cover .card { width: 100%; }
-  .cover .top { padding: 150px 20px 70px; }
+  .cover .card { width: 100%; min-height: min(760px, calc(100dvh - 48px)); display: flex; }
+  .cover .top { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 60px 20px; }
   .cover .name { margin-top: 6px; }
   .cover .btn { margin-top: 28px; box-shadow: 0 10px 20px rgba(28,44,76,.25); }
 
@@ -126,39 +143,11 @@
 <!-- Shared drawings -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <linearGradient id="rib" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#b3cbef"/>
-      <stop offset=".45" stop-color="#7499d3"/>
-      <stop offset="1" stop-color="#42659f"/>
-    </linearGradient>
-    <linearGradient id="ribD" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#5f84c2"/>
-      <stop offset="1" stop-color="#3a5b93"/>
-    </linearGradient>
-    <symbol id="ribbon" viewBox="0 0 440 200">
-      <!-- long band from the bow sweeping to the left edge -->
-      <path d="M318 46 C 240 18 150 14 78 58 C 40 82 36 130 52 186" stroke="url(#rib)" stroke-width="24" fill="none"/>
-      <path d="M318 46 C 240 18 150 14 78 58 C 40 82 36 130 52 186" stroke="#ffffff" stroke-opacity=".28" stroke-width="4" fill="none"/>
-      <path d="M40 186 L52 174 L64 190 L52 200 Z" fill="#f8f1e4"/>
-      <!-- tail to the right edge -->
-      <path d="M326 52 C 360 70 396 92 430 150" stroke="url(#ribD)" stroke-width="22" fill="none"/>
-      <path d="M326 52 C 360 70 396 92 430 150" stroke="#ffffff" stroke-opacity=".22" stroke-width="3" fill="none"/>
-      <!-- short tail -->
-      <path d="M316 54 C 306 74 300 92 298 116" stroke="url(#ribD)" stroke-width="18" fill="none"/>
-      <path d="M288 116 L298 108 L308 118 L298 126 Z" fill="#f8f1e4"/>
-      <!-- bow loops -->
-      <path d="M322 46 C 292 4 248 6 252 36 C 256 64 296 62 322 46 Z" fill="url(#rib)"/>
-      <path d="M322 46 C 352 2 404 6 400 36 C 396 66 350 64 322 46 Z" fill="url(#rib)"/>
-      <path d="M266 30 C 282 34 300 40 316 46" stroke="#ffffff" stroke-opacity=".45" stroke-width="3" fill="none" stroke-linecap="round"/>
-      <path d="M386 28 C 368 34 346 40 328 46" stroke="#ffffff" stroke-opacity=".45" stroke-width="3" fill="none" stroke-linecap="round"/>
-      <ellipse cx="322" cy="47" rx="14" ry="12" fill="#466aa6"/>
-      <ellipse cx="318" cy="43" rx="5" ry="3.5" fill="#ffffff" fill-opacity=".35"/>
-    </symbol>
-    <symbol id="capIcon" viewBox="0 0 100 70">
-      <path d="M50 6 L96 24 L50 42 L4 24 Z" fill="#1c2c4c"/>
-      <path d="M24 33 L24 50 C 34 60 66 60 76 50 L76 33 L50 43 Z" fill="#2a3d63"/>
-      <path d="M50 24 L84 30 L84 52" stroke="#c9a46a" stroke-width="2" fill="none"/>
-      <circle cx="84" cy="54" r="3.5" fill="#c9a46a"/>
+    <symbol id="flourish" viewBox="0 0 40 40">
+      <path d="M3 37 C 3 18 18 3 37 3" stroke="currentColor" stroke-width="1.3" fill="none"/>
+      <path d="M3 26 C 9 25 13 20 11 15 C 9 11 4 12 5 16" stroke="currentColor" stroke-width="1.1" fill="none"/>
+      <path d="M26 3 C 25 9 20 13 15 11 C 11 9 12 4 16 5" stroke="currentColor" stroke-width="1.1" fill="none"/>
+      <circle cx="10" cy="10" r="1.8" fill="currentColor"/>
     </symbol>
     <symbol id="heart" viewBox="0 0 34 32">
       <path d="M17 30 C 6 22 1 16 1 10 C 1 5 5 1 10 1 C 13 1 15.5 3 17 5.5 C 18.5 3 21 1 24 1 C 29 1 33 5 33 10 C 33 16 28 22 17 30 Z" fill="#1c2c4c"/>
@@ -170,8 +159,9 @@
 <div class="cover" id="cover">
   <div class="card">
     <div class="top">
-      <svg class="ribbon" viewBox="0 0 440 200" aria-hidden="true"><use href="#ribbon"/></svg>
-      <div class="script">Trân trọng kính mời</div>
+      <div class="script">Thư mời tham dự</div>
+      <div class="event">Lễ Tốt Nghiệp</div>
+      <div class="script small">của</div>
       <div class="name">Nguyễn Thành Thái</div>
       <button class="btn" id="open" type="button">Mở thiệp <span aria-hidden="true">→</span></button>
     </div>
@@ -180,12 +170,10 @@
 
 <main class="card">
   <header class="top">
-    <svg class="ribbon" viewBox="0 0 440 200" aria-hidden="true"><use href="#ribbon"/></svg>
     <div class="script">Thư mời tham dự</div>
     <div class="event">Lễ Tốt Nghiệp</div>
     <div class="script small">của</div>
     <div class="name">Thành Thái</div>
-    <svg class="cap" viewBox="0 0 100 70" aria-hidden="true"><use href="#capIcon"/></svg>
   </header>
 
   <div class="body">
@@ -207,9 +195,15 @@
     </section>
 
     <!-- Calendar -->
-    <div class="cal" aria-label="Lịch tháng">
-      <h3 id="calTitle">Tháng 12 / 2026</h3>
+    <div class="cal" aria-label="Lịch tháng 12 năm 2026, đánh dấu Chủ Nhật ngày 6">
+      <svg class="corner tl" viewBox="0 0 40 40" aria-hidden="true"><use href="#flourish"/></svg>
+      <svg class="corner tr" viewBox="0 0 40 40" aria-hidden="true"><use href="#flourish"/></svg>
+      <svg class="corner bl" viewBox="0 0 40 40" aria-hidden="true"><use href="#flourish"/></svg>
+      <svg class="corner br" viewBox="0 0 40 40" aria-hidden="true"><use href="#flourish"/></svg>
+      <h3><small>Tháng</small>12 · 2026</h3>
+      <div class="rule" aria-hidden="true">◆</div>
       <div class="grid" id="calGrid"></div>
+      <p class="note">Hẹn gặp bạn Chủ Nhật này!</p>
     </div>
 
     <!-- Place & directions -->
@@ -227,37 +221,37 @@
         <rect x="250" y="0" width="58" height="300" fill="#ffffff"/>
         <line x1="279" y1="0" x2="279" y2="300" stroke="#d9cdb6" stroke-width="2" stroke-dasharray="10 8"/>
         <rect x="0" y="246" width="250" height="26" fill="#ffffff"/>
-        <text x="293" y="40" transform="rotate(90 293 40)" font-family="Be Vietnam Pro, sans-serif" font-size="11" fill="#5b6a86" text-anchor="middle">Nguyễn Văn Cừ</text>
-        <text x="120" y="263" font-family="Be Vietnam Pro, sans-serif" font-size="11" fill="#5b6a86" text-anchor="middle">An Dương Vương</text>
+        <text x="293" y="40" transform="rotate(90 293 40)" font-family="Quicksand, sans-serif" font-size="11" fill="#5b6a86" text-anchor="middle">Nguyễn Văn Cừ</text>
+        <text x="120" y="263" font-family="Quicksand, sans-serif" font-size="11" fill="#5b6a86" text-anchor="middle">An Dương Vương</text>
         <!-- Le Hong Phong -->
         <rect x="14" y="14" width="226" height="86" rx="10" fill="#ebe3d3"/>
-        <text x="28" y="40" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="600" fill="#1c2c4c">THPT chuyên Lê Hồng Phong</text>
+        <text x="28" y="40" font-family="Quicksand, sans-serif" font-size="12" font-weight="600" fill="#1c2c4c">THPT chuyên Lê Hồng Phong</text>
         <rect x="148" y="56" width="82" height="32" rx="6" fill="#1c2c4c"/>
-        <text x="189" y="77" font-family="Be Vietnam Pro, sans-serif" font-size="11" font-weight="600" fill="#fdfaf3" text-anchor="middle">Nhà xe ①</text>
+        <text x="189" y="77" font-family="Quicksand, sans-serif" font-size="11" font-weight="600" fill="#fdfaf3" text-anchor="middle">Nhà xe ①</text>
         <!-- KHTN -->
         <rect x="14" y="110" width="226" height="126" rx="10" fill="#dfe7f3"/>
         <text x="28" y="140" font-family="Playfair Display, serif" font-size="16" font-weight="700" fill="#1c2c4c">ĐH Khoa học Tự nhiên</text>
-        <text x="28" y="158" font-family="Be Vietnam Pro, sans-serif" font-size="11" fill="#5b6a86">Khu chụp ảnh tốt nghiệp</text>
+        <text x="28" y="158" font-family="Quicksand, sans-serif" font-size="11" fill="#5b6a86">Khu chụp ảnh tốt nghiệp</text>
         <rect x="240" y="168" width="10" height="38" rx="2" fill="#b88a55"/>
         <g transform="translate(224 162)">
           <path d="M0 28 C -12 14 -12 1 0 -3 C 12 1 12 14 0 28 Z" fill="#c24b3a"/>
           <circle cx="0" cy="8" r="4" fill="#ffffff"/>
         </g>
-        <text x="232" y="224" font-family="Be Vietnam Pro, sans-serif" font-size="11" font-weight="600" fill="#1c2c4c" text-anchor="end">Cổng 227</text>
+        <text x="232" y="224" font-family="Quicksand, sans-serif" font-size="11" font-weight="600" fill="#1c2c4c" text-anchor="end">Cổng 227</text>
         <path d="M212 92 C 236 112 242 140 244 166" stroke="#b88a55" stroke-width="2.5" fill="none" stroke-dasharray="2 6" stroke-linecap="round"/>
         <!-- Nowzone -->
         <rect x="318" y="34" width="110" height="112" rx="10" fill="#ebe3d3"/>
-        <text x="373" y="72" font-family="Be Vietnam Pro, sans-serif" font-size="13" font-weight="600" fill="#1c2c4c" text-anchor="middle">Nowzone</text>
+        <text x="373" y="72" font-family="Quicksand, sans-serif" font-size="13" font-weight="600" fill="#1c2c4c" text-anchor="middle">Nowzone</text>
         <rect x="334" y="90" width="78" height="32" rx="6" fill="none" stroke="#1c2c4c" stroke-width="1.5"/>
-        <text x="373" y="111" font-family="Be Vietnam Pro, sans-serif" font-size="11" font-weight="600" fill="#1c2c4c" text-anchor="middle">Nhà xe ②</text>
+        <text x="373" y="111" font-family="Quicksand, sans-serif" font-size="11" font-weight="600" fill="#1c2c4c" text-anchor="middle">Nhà xe ②</text>
         <!-- footbridge -->
         <rect x="244" y="178" width="74" height="13" rx="3" fill="#6f93cf"/>
         <g stroke="#ffffff" stroke-width="1.5">
           <line x1="256" y1="178" x2="256" y2="191"/><line x1="268" y1="178" x2="268" y2="191"/><line x1="280" y1="178" x2="280" y2="191"/><line x1="292" y1="178" x2="292" y2="191"/><line x1="304" y1="178" x2="304" y2="191"/>
         </g>
-        <text x="373" y="190" font-family="Be Vietnam Pro, sans-serif" font-size="11" font-weight="600" fill="#1c2c4c" text-anchor="middle">Cầu đi bộ</text>
+        <text x="373" y="190" font-family="Quicksand, sans-serif" font-size="11" font-weight="600" fill="#1c2c4c" text-anchor="middle">Cầu đi bộ</text>
         <path d="M373 124 C 373 150 350 170 320 182" stroke="#b88a55" stroke-width="2.5" fill="none" stroke-dasharray="2 6" stroke-linecap="round"/>
-        <text x="318" y="288" font-family="Be Vietnam Pro, sans-serif" font-size="10" fill="#5b6a86">··· đường đi bộ</text>
+        <text x="318" y="288" font-family="Quicksand, sans-serif" font-size="10" fill="#5b6a86">··· đường đi bộ</text>
       </svg>
       <div class="map-note">Sơ đồ minh họa, không theo tỉ lệ.</div>
 
@@ -272,11 +266,15 @@
           <span class="tag">① Nên gửi ở đây</span>
           <strong>Nhà xe trường THPT chuyên Lê Hồng Phong</strong>
           <p>Trường Lê Hồng Phong nằm sát bên KHTN, cùng phía đường Nguyễn Văn Cừ. Gửi xe xong đi bộ vài bước là tới cổng 227.</p>
+        <iframe class="gmap" title="Bản đồ: Trường THPT chuyên Lê Hồng Phong, 235 Nguyễn Văn Cừ, TP. Hồ Chí Minh" src="https://maps.google.com/maps?q=Tr%C6%B0%E1%BB%9Dng%20THPT%20chuy%C3%AAn%20L%C3%AA%20H%E1%BB%93ng%20Phong%2C%20235%20Nguy%E1%BB%85n%20V%C4%83n%20C%E1%BB%AB%2C%20TP.%20H%E1%BB%93%20Ch%C3%AD%20Minh&amp;z=17&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <a class="btn ghost sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=Tr%C6%B0%E1%BB%9Dng%20THPT%20chuy%C3%AAn%20L%C3%AA%20H%E1%BB%93ng%20Phong%2C%20235%20Nguy%E1%BB%85n%20V%C4%83n%20C%E1%BB%AB%2C%20TP.%20H%E1%BB%93%20Ch%C3%AD%20Minh" target="_blank" rel="noopener">Chỉ đường tới đây</a>
         </div>
         <div class="opt">
           <span class="tag">② Nếu nhà xe Lê Hồng Phong đã đông</span>
           <strong>Nhà xe Nowzone, bên kia đường</strong>
           <p>Gửi xe ở Nowzone, rồi đi cầu đi bộ băng qua đường Nguyễn Văn Cừ sang phía trường KHTN.</p>
+        <iframe class="gmap" title="Bản đồ: Nowzone, 235 Nguyễn Văn Cừ, Quận 1, TP. Hồ Chí Minh" src="https://maps.google.com/maps?q=Nowzone%2C%20235%20Nguy%E1%BB%85n%20V%C4%83n%20C%E1%BB%AB%2C%20Qu%E1%BA%ADn%201%2C%20TP.%20H%E1%BB%93%20Ch%C3%AD%20Minh&amp;z=17&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <a class="btn ghost sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=Nowzone%2C%20235%20Nguy%E1%BB%85n%20V%C4%83n%20C%E1%BB%AB%2C%20Qu%E1%BA%ADn%201%2C%20TP.%20H%E1%BB%93%20Ch%C3%AD%20Minh" target="_blank" rel="noopener">Chỉ đường tới đây</a>
         </div>
       </div>
       <p class="tip"><b>Ghé lúc nào cũng được</b> trong khoảng 10:30 – 12:00, mình chụp ảnh tốt nghiệp trong khuôn viên trường suốt thời gian đó.</p>
@@ -320,10 +318,12 @@
     const first = (new Date(y, m, 1).getDay() + 6) % 7;
     const days = new Date(y, m + 1, 0).getDate();
     for (let i = 0; i < first; i++) html += '<div class="d"></div>';
+    const today = new Date();
     for (let d = 1; d <= days; d++) {
+      const past = new Date(y, m, d, 23, 59) < today && d !== day;
       html += d === day
         ? '<div class="d on"><svg viewBox="0 0 34 32" aria-hidden="true"><use href="#heart"/></svg><span>' + d + '</span></div>'
-        : '<div class="d">' + d + '</div>';
+        : '<div class="d' + (past ? ' past' : '') + '">' + d + '</div>';
     }
     grid.innerHTML = html;
   })();
