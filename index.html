@@ -13,15 +13,15 @@
   /* Layout: one narrow paper card, cover with ribbon -> date -> directions (main) -> contact */
   :root {
     /* single dark look: navy background, off-white text, muted champagne for small labels only */
-    --bg: #17243f;
-    --surface: #1e2d4c;
-    --text: #f3f1ec;
-    --text-muted: #a9b3c6;
+    --bg: #0b2a4a;
+    --surface: #10345a;
+    --text: #f2e9d8;
+    --text-muted: #8fb3c7;
     --ribbon: #8fb0e4;
     --ribbon-dark: #44679f;
-    --accent: #c8b48e;
-    --border: #33446a;
-    --on-accent: #17243f;
+    --accent: #d6bf91;
+    --border: #1d4d7a;
+    --on-accent: #0b2a4a;
     --f-display: "Playfair Display", "Times New Roman", serif;
     --f-script: "Dancing Script", "Brush Script MT", cursive;
     --f-body: "Be Vietnam Pro", "Segoe UI", system-ui, sans-serif;
@@ -87,7 +87,7 @@
   .place-head { padding: 18px 18px 6px; }
   .place-head strong { display: block; font-size: 1.05rem; }
   .place-head p { margin: 2px 0 0; color: var(--text-muted); }
-  .map { display: block; width: 100%; height: auto; background: #18264a; border-block: 1px solid var(--border); }
+  .map { display: block; width: 100%; height: auto; background: #0e3054; border-block: 1px solid var(--border); }
   .map-note { font-size: .74rem; color: var(--text-muted); padding: 6px 18px 0; }
   .actions { display: flex; flex-wrap: wrap; gap: 10px; padding: 14px 18px 18px; }
   .actions .btn { flex: 1 1 180px; }
@@ -183,36 +183,36 @@
       </div>
 
       <svg class="map" viewBox="0 0 520 300" role="img" aria-label="Sơ đồ: cổng trường số 227 nằm trên đường Nguyễn Văn Cừ, gần góc đường An Dương Vương">
-        <rect width="520" height="300" fill="#18264a"/>
+        <rect width="520" height="300" fill="#0e3054"/>
         <!-- blocks -->
-        <rect x="24" y="22" width="290" height="190" rx="10" fill="#24386a" stroke="#3d5590"/>
-        <rect x="400" y="22" width="100" height="190" rx="10" fill="#1f2f55"/>
-        <rect x="24" y="262" width="290" height="40" rx="8" fill="#1f2f55"/>
-        <rect x="400" y="262" width="100" height="40" rx="8" fill="#1f2f55"/>
+        <rect x="24" y="22" width="290" height="190" rx="10" fill="#1d4d7a" stroke="#2d6396"/>
+        <rect x="400" y="22" width="100" height="190" rx="10" fill="#123a62"/>
+        <rect x="24" y="262" width="290" height="40" rx="8" fill="#123a62"/>
+        <rect x="400" y="262" width="100" height="40" rx="8" fill="#123a62"/>
         <!-- roads -->
-        <rect x="330" y="0" width="54" height="300" fill="#33466f"/>
-        <rect x="0" y="222" width="520" height="30" fill="#33466f"/>
-        <line x1="357" y1="0" x2="357" y2="222" stroke="#c8b48e" stroke-width="2" stroke-dasharray="10 8"/>
-        <text x="372" y="120" transform="rotate(90 372 120)" font-family="Be Vietnam Pro, sans-serif" font-size="13" fill="#a9b3c6" text-anchor="middle">Nguyễn Văn Cừ</text>
-        <text x="150" y="242" font-family="Be Vietnam Pro, sans-serif" font-size="13" fill="#a9b3c6" text-anchor="middle">An Dương Vương</text>
+        <rect x="330" y="0" width="54" height="300" fill="#2a557f"/>
+        <rect x="0" y="222" width="520" height="30" fill="#2a557f"/>
+        <line x1="357" y1="0" x2="357" y2="222" stroke="#d6bf91" stroke-width="2" stroke-dasharray="10 8"/>
+        <text x="372" y="120" transform="rotate(90 372 120)" font-family="Be Vietnam Pro, sans-serif" font-size="13" fill="#8fb3c7" text-anchor="middle">Nguyễn Văn Cừ</text>
+        <text x="150" y="242" font-family="Be Vietnam Pro, sans-serif" font-size="13" fill="#8fb3c7" text-anchor="middle">An Dương Vương</text>
         <!-- campus -->
-        <text x="169" y="96" font-family="Playfair Display, serif" font-size="19" font-weight="700" fill="#f3f1ec" text-anchor="middle">ĐH Khoa học Tự nhiên</text>
-        <text x="169" y="118" font-family="Be Vietnam Pro, sans-serif" font-size="12" fill="#a9b3c6" text-anchor="middle">Hội trường · khu lễ tốt nghiệp</text>
-        <rect x="128" y="134" width="82" height="40" rx="6" fill="#c8b48e"/>
-        <text x="169" y="159" font-family="Be Vietnam Pro, sans-serif" font-size="12" fill="#14203a" text-anchor="middle">Hội trường</text>
+        <text x="169" y="96" font-family="Playfair Display, serif" font-size="19" font-weight="700" fill="#f2e9d8" text-anchor="middle">ĐH Khoa học Tự nhiên</text>
+        <text x="169" y="118" font-family="Be Vietnam Pro, sans-serif" font-size="12" fill="#8fb3c7" text-anchor="middle">Hội trường · khu lễ tốt nghiệp</text>
+        <rect x="128" y="134" width="82" height="40" rx="6" fill="#d6bf91"/>
+        <text x="169" y="159" font-family="Be Vietnam Pro, sans-serif" font-size="12" fill="#0b2a4a" text-anchor="middle">Hội trường</text>
         <!-- path gate -> hall -->
-        <path d="M322 150 C 280 150 250 154 212 154" stroke="#c8b48e" stroke-width="3" fill="none" stroke-dasharray="2 7" stroke-linecap="round"/>
+        <path d="M322 150 C 280 150 250 154 212 154" stroke="#d6bf91" stroke-width="3" fill="none" stroke-dasharray="2 7" stroke-linecap="round"/>
         <!-- gate pin -->
-        <rect x="312" y="132" width="18" height="36" rx="3" fill="#c8b48e"/>
+        <rect x="312" y="132" width="18" height="36" rx="3" fill="#d6bf91"/>
         <g transform="translate(321 96)">
           <path d="M0 30 C -14 14 -14 0 0 -4 C 14 0 14 14 0 30 Z" fill="#c24b3a"/>
-          <circle cx="0" cy="8" r="5" fill="#33466f"/>
+          <circle cx="0" cy="8" r="5" fill="#2a557f"/>
         </g>
-        <text x="300" y="190" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="600" fill="#f3f1ec" text-anchor="end">Cổng chính 227</text>
+        <text x="300" y="190" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="600" fill="#f2e9d8" text-anchor="end">Cổng chính 227</text>
         <!-- compass -->
         <g transform="translate(470 270)" font-family="Be Vietnam Pro, sans-serif">
-          <text x="0" y="-6" font-size="11" fill="#a9b3c6" text-anchor="middle">B</text>
-          <path d="M0 -2 L5 12 L0 9 L-5 12 Z" fill="#a9b3c6"/>
+          <text x="0" y="-6" font-size="11" fill="#8fb3c7" text-anchor="middle">B</text>
+          <path d="M0 -2 L5 12 L0 9 L-5 12 Z" fill="#8fb3c7"/>
         </g>
       </svg>
       <div class="map-note">Sơ đồ minh họa, không theo tỉ lệ. Bấm “Mở Google Maps” để xem đường đi thật.</div>
