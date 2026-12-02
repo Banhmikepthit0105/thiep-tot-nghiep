@@ -3,305 +3,347 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta property="og:title" content="Thư mời Lễ Tốt Nghiệp - Nguyễn Thành Thái">
-<meta property="og:description" content="Chủ Nhật 06.12.2026, 10:30 – 12:00 · ĐH Khoa học Tự nhiên, 227 Nguyễn Văn Cừ, Quận 5">
-<title>Thiệp Tốt Nghiệp KHTN</title>
+<meta property="og:title" content="Thư mời Lễ Tốt Nghiệp của Thành Thái">
+<meta property="og:description" content="Chủ Nhật 06.12.2026, 10:30 – 12:00 · ĐH Khoa học Tự nhiên, 227 Nguyễn Văn Cừ">
+<title>Thiệp Tốt Nghiệp Thành Thái</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Dancing+Script:wght@500;700&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Dancing+Script:wght@500;600&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
 <style>
-  /* Layout: one narrow paper card, cover with ribbon -> date -> directions (main) -> contact */
+  /* Layout: phone-width cream invitation card centered on a navy page.
+     Order: ribbon header -> date/time -> month calendar -> place & parking -> countdown -> contact */
   :root {
-    /* single dark look: navy background, off-white text, muted champagne for small labels only */
-    --bg: #0b2a4a;
-    --surface: #10345a;
-    --text: #f2e9d8;
-    --text-muted: #8fb3c7;
-    --ribbon: #8fb0e4;
-    --ribbon-dark: #44679f;
-    --accent: #d6bf91;
-    --border: #1d4d7a;
-    --on-accent: #0b2a4a;
+    --page: #0b2a4a;          /* navy page behind the card */
+    --card: #fdfaf3;          /* card body */
+    --card-top: #f8f1e4;      /* header band */
+    --ink: #1c2c4c;           /* main text */
+    --ink-soft: #5b6a86;      /* secondary text */
+    --gold: #b88a55;          /* small labels, script lines */
+    --rule: #e6dccb;          /* borders */
+    --blue: #6f93cf;          /* ribbon blue */
     --f-display: "Playfair Display", "Times New Roman", serif;
     --f-script: "Dancing Script", "Brush Script MT", cursive;
     --f-body: "Be Vietnam Pro", "Segoe UI", system-ui, sans-serif;
-    color-scheme: dark;
+    color-scheme: light;
   }
   * { box-sizing: border-box; }
-  html, body { background: var(--bg); color: var(--text); }
+  html, body { background: var(--page); color: var(--ink); }
   body {
     font-family: var(--f-body); font-size: 15px; line-height: 1.6;
     padding-left: max(16px, env(safe-area-inset-left, 0px));
     padding-right: max(16px, env(safe-area-inset-right, 0px));
-    padding-block: 0 48px;
+    padding-block: 24px 40px;
   }
-  .wrap { max-width: 520px; margin: 0 auto; }
+  .card {
+    max-width: 440px; margin: 0 auto; background: var(--card);
+    border-radius: 18px; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,.35);
+  }
+
+  /* ---------- Header band ---------- */
+  .top { position: relative; background: var(--card-top); text-align: center; padding: 120px 20px 44px; }
+  .top .ribbon { position: absolute; inset: 0 0 auto 0; width: 100%; height: auto; pointer-events: none; }
+  .script { font-family: var(--f-script); color: var(--gold); font-size: 1.75rem; line-height: 1.15; }
+  .script.small { font-size: 1.25rem; }
+  .event { font-family: var(--f-display); font-weight: 600; font-size: 1.85rem; letter-spacing: .02em; text-transform: uppercase; line-height: 1.2; }
+  .name { font-family: var(--f-display); font-weight: 700; font-size: clamp(2.3rem, 11vw, 3.1rem); letter-spacing: .05em; text-transform: uppercase; line-height: 1.1; margin-top: 18px; text-wrap: balance; }
+  .cap { position: absolute; left: 14px; bottom: 6px; width: 70px; height: auto; }
+
+  /* ---------- Sections ---------- */
+  .body { padding: 34px 22px 36px; display: grid; gap: 40px; }
+  .label { font-size: .68rem; letter-spacing: .28em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+  .icon { width: 22px; height: 22px; color: var(--ink); }
+  .center { text-align: center; display: grid; justify-items: center; gap: 4px; }
+
+  .when { display: grid; grid-template-columns: 1fr 1px 1fr; align-items: start; }
+  .when .sep { background: var(--rule); align-self: stretch; }
+  .when .big { font-weight: 700; font-size: 1.6rem; line-height: 1.15; font-variant-numeric: tabular-nums; }
+  .when .mid { font-weight: 500; font-size: 1.15rem; }
+
+  .cal { border: 1px solid var(--rule); border-radius: 16px; padding: 0 14px 14px; width: 100%; max-width: 340px; margin: 0 auto; }
+  .cal h3 { margin: 0; text-align: center; font-weight: 600; font-size: 1.2rem; padding: 16px 0 12px; border-bottom: 2px solid var(--ink); }
+  .cal .grid { display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; row-gap: 8px; margin-top: 12px; font-size: .9rem; color: var(--ink-soft); }
+  .cal .dow { color: var(--gold); font-weight: 600; font-size: .78rem; }
+  .cal .d { height: 32px; display: grid; place-items: center; position: relative; }
+  .cal .d.on { color: #fff; font-weight: 700; }
+  .cal .d.on svg { position: absolute; width: 34px; height: 32px; inset: 0; margin: auto; z-index: 0; }
+  .cal .d.on span { position: relative; z-index: 1; }
+
+  h2 { font-family: var(--f-display); font-weight: 700; font-size: 1.45rem; margin: 2px 0 0; text-wrap: balance; }
+  .addr { color: var(--ink-soft); margin: 0; }
+  .map { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--rule); margin-top: 14px; }
+  .map-note { font-size: .74rem; color: var(--ink-soft); margin-top: 6px; text-align: center; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    font: 600 .8rem/1 var(--f-body); letter-spacing: .08em; text-transform: uppercase;
+    padding: 13px 20px; border-radius: 999px; border: 1.5px solid var(--ink);
+    background: var(--ink); color: var(--card); cursor: pointer; text-decoration: none;
+  }
+  .btn.ghost { background: transparent; color: var(--ink); }
+  .btn:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .actions .btn { flex: 1 1 150px; }
+
+  .park { display: grid; gap: 10px; margin-top: 22px; }
+  .park h3 { font-family: var(--f-display); font-size: 1.15rem; margin: 0; }
+  .opt { border: 1px solid var(--rule); border-radius: 14px; padding: 12px 14px; background: #fff; }
+  .opt .tag { font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; color: var(--gold); }
+  .opt strong { display: block; }
+  .opt p { margin: 3px 0 0; color: var(--ink-soft); font-size: .92rem; }
+  .tip { margin: 14px 0 0; font-size: .92rem; color: var(--ink-soft); }
+  .tip b { color: var(--ink); }
+
+  .countdown { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; width: 100%; margin-top: 10px; }
+  .countdown div { border: 1px solid var(--rule); border-radius: 14px; padding: 14px 2px 10px; background: #fff; min-width: 0; }
+  .countdown b { display: block; font-family: var(--f-display); font-weight: 700; font-size: clamp(2rem, 9vw, 2.6rem); line-height: 1.05; font-variant-numeric: tabular-nums; }
+  .countdown span { font-size: .76rem; color: var(--ink-soft); }
+
+  .phone { font-family: var(--f-display); font-weight: 700; font-size: 1.8rem; letter-spacing: .04em; user-select: all; font-variant-numeric: tabular-nums; }
 
   /* ---------- Cover ---------- */
   .cover {
-    position: fixed; inset: 0; z-index: 20; background: var(--bg);
-    display: flex; flex-direction: column; align-items: center; justify-content: center;
-    text-align: center; gap: 4px;
+    position: fixed; inset: 0; z-index: 20; background: var(--page); overflow-y: auto;
     padding: calc(env(safe-area-inset-top,0px) + 24px) max(16px, env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 24px) max(16px, env(safe-area-inset-left,0px));
-    transition: opacity .7s ease, transform .7s ease;
+    display: grid; place-items: center; transition: opacity .6s ease, transform .6s ease;
   }
-  .cover.gone { opacity: 0; transform: translateY(-24px); pointer-events: none; }
-  .ribbon { width: min(340px, 82vw); height: auto; margin-bottom: -18px; filter: drop-shadow(0 8px 12px rgba(0,0,0,.35)); }
-  .script { font-family: var(--f-script); color: var(--accent); font-size: 1.6rem; line-height: 1.2; }
-  .event { font-family: var(--f-display); font-weight: 500; font-size: 1.7rem; letter-spacing: .04em; text-transform: uppercase; }
-  .name { font-family: var(--f-display); font-weight: 700; font-size: clamp(2.2rem, 9vw, 3.2rem); letter-spacing: .03em; text-transform: uppercase; line-height: 1.15; text-wrap: balance; }
-  .degree { color: var(--text-muted); font-size: .95rem; }
-  .btn {
-    display: inline-flex; align-items: center; gap: 8px; justify-content: center;
-    font: 600 .82rem/1 var(--f-body); letter-spacing: .08em; text-transform: uppercase;
-    padding: 14px 22px; border-radius: 999px; border: 1.5px solid var(--text);
-    background: var(--text); color: var(--bg); cursor: pointer; text-decoration: none;
-    transition: transform .15s ease, background .15s ease;
-  }
-  .btn:hover { transform: translateY(-1px); }
-  .btn.ghost { background: transparent; color: var(--text); border-color: var(--text-muted); }
-  .btn:focus-visible { outline: 3px solid var(--ribbon); outline-offset: 3px; }
-  .cover .btn { margin-top: 22px; box-shadow: 0 8px 18px rgba(0,0,0,.35); }
-
-  /* ---------- Page ---------- */
-  header.hero { text-align: center; padding-top: 28px; display: grid; justify-items: center; gap: 2px; }
-  header.hero .ribbon { width: min(220px, 60vw); margin-bottom: -10px; }
-  .date-row {
-    display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 14px;
-    margin: 22px 0 6px; text-align: center;
-  }
-  .date-row .side { border-block: 1px solid var(--border); padding: 8px 0; font-size: .9rem; color: var(--text-muted); }
-  .date-row .day { font-family: var(--f-display); font-size: 3rem; font-weight: 700; line-height: 1; }
-  .date-row .month { font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: var(--text-muted); }
-  .label { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
-
-  .countdown { display: flex; justify-content: center; gap: 10px; margin-top: 18px; }
-  .countdown div { min-width: 64px; text-align: center; padding: 8px 4px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
-  .countdown b { display: block; font-family: var(--f-display); font-size: 1.5rem; font-variant-numeric: tabular-nums; }
-  .countdown span { font-size: .72rem; color: var(--text-muted); }
-
-
-  .photo { margin: 28px auto 0; max-width: 360px; aspect-ratio: 4 / 5; border-radius: 180px 180px 14px 14px; overflow: hidden;
-    border: 1px solid var(--border); background: var(--surface); display: grid; place-items: center; position: relative; }
-  .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .photo .ph { text-align: center; color: var(--text-muted); padding: 24px; font-size: .9rem; }
-  .photo .ph b { display: block; font-family: var(--f-script); color: var(--accent); font-size: 1.5rem; font-weight: 500; }
-  section { margin-top: 40px; }
-  h2 { font-family: var(--f-display); font-weight: 700; font-size: 1.6rem; margin: 2px 0 12px; text-wrap: balance; }
-
-  .place { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
-  .place-head { padding: 18px 18px 6px; }
-  .place-head strong { display: block; font-size: 1.05rem; }
-  .place-head p { margin: 2px 0 0; color: var(--text-muted); }
-  .map { display: block; width: 100%; height: auto; background: #0e3054; border-block: 1px solid var(--border); }
-  .map-note { font-size: .74rem; color: var(--text-muted); padding: 6px 18px 0; }
-  .actions { display: flex; flex-wrap: wrap; gap: 10px; padding: 14px 18px 18px; }
-  .actions .btn { flex: 1 1 180px; }
-
-  ol.steps { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 12px; }
-  ol.steps li { display: grid; grid-template-columns: 30px 1fr; gap: 12px; align-items: start; }
-  ol.steps li > i {
-    font-style: normal; width: 30px; height: 30px; border-radius: 50%;
-    display: grid; place-items: center; border: 1px solid var(--accent); color: var(--accent);
-    font: 600 .85rem/1 var(--f-body);
-  }
-  ol.steps p { margin: 3px 0 0; min-width: 0; }
-  ol.steps b { font-weight: 600; }
-
-  .contact { text-align: center; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px 18px; }
-  .phone { font-family: var(--f-display); font-size: 1.7rem; font-weight: 700; letter-spacing: .04em; user-select: all; font-variant-numeric: tabular-nums; }
-  .contact .actions { justify-content: center; padding: 10px 0 0; }
-
-  footer { text-align: center; margin-top: 44px; color: var(--text-muted); }
-  footer .script { font-size: 1.35rem; }
+  .cover.gone { opacity: 0; transform: scale(1.03); pointer-events: none; }
+  .cover .card { width: 100%; }
+  .cover .top { padding: 150px 20px 70px; }
+  .cover .name { margin-top: 6px; }
+  .cover .btn { margin-top: 28px; box-shadow: 0 10px 20px rgba(28,44,76,.25); }
 
   .toast {
     position: fixed; left: 50%; bottom: calc(env(safe-area-inset-bottom,0px) + 20px); transform: translate(-50%, 20px);
-    background: var(--text); color: var(--bg); padding: 10px 18px; border-radius: 999px; font-size: .85rem;
+    background: var(--ink); color: var(--card); padding: 10px 18px; border-radius: 999px; font-size: .85rem;
     opacity: 0; transition: .25s; pointer-events: none; z-index: 30;
   }
   .toast.show { opacity: 1; transform: translate(-50%, 0); }
-
-  @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
 <style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
 </head>
 <body>
 
-<!-- Reusable ribbon drawing -->
+<!-- Shared drawings -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <linearGradient id="rb" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#9db8e4"/>
-      <stop offset=".5" stop-color="#6f93cf"/>
-      <stop offset="1" stop-color="#44679f"/>
+    <linearGradient id="rib" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b3cbef"/>
+      <stop offset=".45" stop-color="#7499d3"/>
+      <stop offset="1" stop-color="#42659f"/>
     </linearGradient>
-    <symbol id="bow" viewBox="0 0 340 170">
-      <path d="M170 74 C120 30 70 18 52 40 C36 60 70 92 170 84 Z" fill="url(#rb)"/>
-      <path d="M170 74 C220 30 270 18 288 40 C304 60 270 92 170 84 Z" fill="url(#rb)"/>
-      <path d="M92 50 C112 54 140 66 166 78" stroke="#ffffff" stroke-opacity=".45" stroke-width="3" fill="none" stroke-linecap="round"/>
-      <path d="M248 50 C228 54 200 66 174 78" stroke="#ffffff" stroke-opacity=".45" stroke-width="3" fill="none" stroke-linecap="round"/>
-      <path d="M162 84 C130 110 96 130 60 160 L82 166 L92 146 C120 128 150 108 170 90 Z" fill="url(#rb)"/>
-      <path d="M178 84 C210 110 244 130 280 160 L258 166 L248 146 C220 128 190 108 170 90 Z" fill="url(#rb)"/>
-      <ellipse cx="170" cy="80" rx="15" ry="13" fill="#44679f"/>
-      <ellipse cx="166" cy="76" rx="6" ry="4" fill="#ffffff" fill-opacity=".35"/>
+    <linearGradient id="ribD" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5f84c2"/>
+      <stop offset="1" stop-color="#3a5b93"/>
+    </linearGradient>
+    <symbol id="ribbon" viewBox="0 0 440 200">
+      <!-- long band from the bow sweeping to the left edge -->
+      <path d="M318 46 C 240 18 150 14 78 58 C 40 82 36 130 52 186" stroke="url(#rib)" stroke-width="24" fill="none"/>
+      <path d="M318 46 C 240 18 150 14 78 58 C 40 82 36 130 52 186" stroke="#ffffff" stroke-opacity=".28" stroke-width="4" fill="none"/>
+      <path d="M40 186 L52 174 L64 190 L52 200 Z" fill="#f8f1e4"/>
+      <!-- tail to the right edge -->
+      <path d="M326 52 C 360 70 396 92 430 150" stroke="url(#ribD)" stroke-width="22" fill="none"/>
+      <path d="M326 52 C 360 70 396 92 430 150" stroke="#ffffff" stroke-opacity=".22" stroke-width="3" fill="none"/>
+      <!-- short tail -->
+      <path d="M316 54 C 306 74 300 92 298 116" stroke="url(#ribD)" stroke-width="18" fill="none"/>
+      <path d="M288 116 L298 108 L308 118 L298 126 Z" fill="#f8f1e4"/>
+      <!-- bow loops -->
+      <path d="M322 46 C 292 4 248 6 252 36 C 256 64 296 62 322 46 Z" fill="url(#rib)"/>
+      <path d="M322 46 C 352 2 404 6 400 36 C 396 66 350 64 322 46 Z" fill="url(#rib)"/>
+      <path d="M266 30 C 282 34 300 40 316 46" stroke="#ffffff" stroke-opacity=".45" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M386 28 C 368 34 346 40 328 46" stroke="#ffffff" stroke-opacity=".45" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <ellipse cx="322" cy="47" rx="14" ry="12" fill="#466aa6"/>
+      <ellipse cx="318" cy="43" rx="5" ry="3.5" fill="#ffffff" fill-opacity=".35"/>
+    </symbol>
+    <symbol id="capIcon" viewBox="0 0 100 70">
+      <path d="M50 6 L96 24 L50 42 L4 24 Z" fill="#1c2c4c"/>
+      <path d="M24 33 L24 50 C 34 60 66 60 76 50 L76 33 L50 43 Z" fill="#2a3d63"/>
+      <path d="M50 24 L84 30 L84 52" stroke="#c9a46a" stroke-width="2" fill="none"/>
+      <circle cx="84" cy="54" r="3.5" fill="#c9a46a"/>
+    </symbol>
+    <symbol id="heart" viewBox="0 0 34 32">
+      <path d="M17 30 C 6 22 1 16 1 10 C 1 5 5 1 10 1 C 13 1 15.5 3 17 5.5 C 18.5 3 21 1 24 1 C 29 1 33 5 33 10 C 33 16 28 22 17 30 Z" fill="#1c2c4c"/>
     </symbol>
   </defs>
 </svg>
 
+<!-- Cover (before opening) -->
 <div class="cover" id="cover">
-  <svg class="ribbon" viewBox="0 0 340 170" role="img" aria-label="Nơ ruy băng"><use href="#bow"/></svg>
-  <div class="script">Thư mời tham dự</div>
-  <div class="event">Lễ Tốt Nghiệp</div>
-  <div class="script" style="font-size:1.2rem">của</div>
-  <div class="name" data-f="name">Nguyễn Thành Thái</div>
-  <button class="btn" id="open" type="button">Mở thiệp <span aria-hidden="true">→</span></button>
+  <div class="card">
+    <div class="top">
+      <svg class="ribbon" viewBox="0 0 440 200" aria-hidden="true"><use href="#ribbon"/></svg>
+      <div class="script">Trân trọng kính mời</div>
+      <div class="name">Nguyễn Thành Thái</div>
+      <button class="btn" id="open" type="button">Mở thiệp <span aria-hidden="true">→</span></button>
+    </div>
+  </div>
 </div>
 
-<main class="wrap">
-  <header class="hero">
-    <svg class="ribbon" viewBox="0 0 340 170" aria-hidden="true"><use href="#bow"/></svg>
-    <div class="script">Trân trọng kính mời</div>
-    <div class="name" data-f="name">Nguyễn Thành Thái</div>
-    <div class="degree" data-f="degree">Tân cử nhân ngành Công nghệ Thông tin</div>
-
-    <div class="date-row">
-      <div class="side"><span data-f="weekday">Chủ Nhật</span></div>
-      <div><div class="day" id="dDay">20</div><div class="month" id="dMonth">Tháng 12 · 2026</div></div>
-      <div class="side"><span data-f="time">8:00 sáng</span></div>
-    </div>
-
-    <div class="countdown" aria-label="Đếm ngược">
-      <div><b id="cD">--</b><span>Ngày</span></div>
-      <div><b id="cH">--</b><span>Giờ</span></div>
-      <div><b id="cM">--</b><span>Phút</span></div>
-    </div>
+<main class="card">
+  <header class="top">
+    <svg class="ribbon" viewBox="0 0 440 200" aria-hidden="true"><use href="#ribbon"/></svg>
+    <div class="script">Thư mời tham dự</div>
+    <div class="event">Lễ Tốt Nghiệp</div>
+    <div class="script small">của</div>
+    <div class="name">Thành Thái</div>
+    <svg class="cap" viewBox="0 0 100 70" aria-hidden="true"><use href="#capIcon"/></svg>
   </header>
 
-  <figure class="photo" aria-label="Ảnh tốt nghiệp">
-    <img id="photo" src="anh.jpg" alt="Ảnh tốt nghiệp của Nguyễn Thành Thái" onerror="this.hidden=true;document.getElementById('photoPh').hidden=false">
-    <div class="ph" id="photoPh" hidden><b>Ảnh của bạn</b>Đặt file anh.jpg cạnh index.html</div>
-  </figure>
+  <div class="body">
+    <!-- Date & time -->
+    <section class="when" aria-label="Thời gian">
+      <div class="center">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><circle cx="8" cy="15" r=".8" fill="currentColor"/><circle cx="12" cy="15" r=".8" fill="currentColor"/><circle cx="16" cy="15" r=".8" fill="currentColor"/></svg>
+        <div class="label">Ngày</div>
+        <div class="mid" id="weekday">Chủ Nhật</div>
+        <div class="big" id="dateText">06.12.2026</div>
+      </div>
+      <div class="sep"></div>
+      <div class="center">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        <div class="label">Giờ</div>
+        <div class="big">10:30</div>
+        <div class="mid">đến 12:00</div>
+      </div>
+    </section>
 
-  <section aria-labelledby="h-way">
-    <div class="label">Địa điểm & chỉ đường</div>
-    <h2 id="h-way">Trường ĐH Khoa học Tự nhiên</h2>
+    <!-- Calendar -->
+    <div class="cal" aria-label="Lịch tháng">
+      <h3 id="calTitle">Tháng 12 / 2026</h3>
+      <div class="grid" id="calGrid"></div>
+    </div>
 
-    <div class="place">
-      <div class="place-head">
-        <strong data-f="hall">Cơ sở Nguyễn Văn Cừ, Quận 5</strong>
-        <p id="addr">227 Nguyễn Văn Cừ, Phường 4, Quận 5 (nay là phường Chợ Quán), TP. Hồ Chí Minh</p>
+    <!-- Place & directions -->
+    <section aria-labelledby="h-way">
+      <div class="center">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        <div class="label">Địa điểm</div>
+        <h2 id="h-way">Trường ĐH Khoa học Tự nhiên</h2>
+        <p class="addr" id="addr">227 Nguyễn Văn Cừ, phường Chợ Quán, TP. Hồ Chí Minh</p>
       </div>
 
-      <svg class="map" viewBox="0 0 520 300" role="img" aria-label="Sơ đồ: cổng trường số 227 nằm trên đường Nguyễn Văn Cừ, gần góc đường An Dương Vương">
-        <rect width="520" height="300" fill="#0e3054"/>
-        <!-- blocks -->
-        <rect x="24" y="22" width="290" height="190" rx="10" fill="#1d4d7a" stroke="#2d6396"/>
-        <rect x="400" y="22" width="100" height="190" rx="10" fill="#123a62"/>
-        <rect x="24" y="262" width="290" height="40" rx="8" fill="#123a62"/>
-        <rect x="400" y="262" width="100" height="40" rx="8" fill="#123a62"/>
+      <svg class="map" viewBox="0 0 440 300" role="img" aria-label="Sơ đồ: ĐH Khoa học Tự nhiên và trường Lê Hồng Phong nằm sát nhau cùng phía đường Nguyễn Văn Cừ; Nowzone ở bên kia đường, có cầu đi bộ qua đường">
+        <rect width="440" height="300" fill="#f4eee2"/>
         <!-- roads -->
-        <rect x="330" y="0" width="54" height="300" fill="#2a557f"/>
-        <rect x="0" y="222" width="520" height="30" fill="#2a557f"/>
-        <line x1="357" y1="0" x2="357" y2="222" stroke="#d6bf91" stroke-width="2" stroke-dasharray="10 8"/>
-        <text x="372" y="120" transform="rotate(90 372 120)" font-family="Be Vietnam Pro, sans-serif" font-size="13" fill="#8fb3c7" text-anchor="middle">Nguyễn Văn Cừ</text>
-        <text x="150" y="242" font-family="Be Vietnam Pro, sans-serif" font-size="13" fill="#8fb3c7" text-anchor="middle">An Dương Vương</text>
-        <!-- campus -->
-        <text x="169" y="96" font-family="Playfair Display, serif" font-size="19" font-weight="700" fill="#f2e9d8" text-anchor="middle">ĐH Khoa học Tự nhiên</text>
-        <text x="169" y="118" font-family="Be Vietnam Pro, sans-serif" font-size="12" fill="#8fb3c7" text-anchor="middle">Khu chụp ảnh tốt nghiệp</text>
-        <rect x="128" y="134" width="82" height="40" rx="6" fill="#d6bf91"/>
-        <text x="169" y="159" font-family="Be Vietnam Pro, sans-serif" font-size="12" fill="#0b2a4a" text-anchor="middle">Điểm hẹn</text>
-        <!-- path gate -> hall -->
-        <path d="M322 150 C 280 150 250 154 212 154" stroke="#d6bf91" stroke-width="3" fill="none" stroke-dasharray="2 7" stroke-linecap="round"/>
-        <!-- gate pin -->
-        <rect x="312" y="132" width="18" height="36" rx="3" fill="#d6bf91"/>
-        <g transform="translate(321 96)">
-          <path d="M0 30 C -14 14 -14 0 0 -4 C 14 0 14 14 0 30 Z" fill="#c24b3a"/>
-          <circle cx="0" cy="8" r="5" fill="#2a557f"/>
+        <rect x="250" y="0" width="58" height="300" fill="#ffffff"/>
+        <line x1="279" y1="0" x2="279" y2="300" stroke="#d9cdb6" stroke-width="2" stroke-dasharray="10 8"/>
+        <rect x="0" y="246" width="250" height="26" fill="#ffffff"/>
+        <text x="293" y="40" transform="rotate(90 293 40)" font-family="Be Vietnam Pro, sans-serif" font-size="11" fill="#5b6a86" text-anchor="middle">Nguyễn Văn Cừ</text>
+        <text x="120" y="263" font-family="Be Vietnam Pro, sans-serif" font-size="11" fill="#5b6a86" text-anchor="middle">An Dương Vương</text>
+        <!-- Le Hong Phong -->
+        <rect x="14" y="14" width="226" height="86" rx="10" fill="#ebe3d3"/>
+        <text x="28" y="40" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="600" fill="#1c2c4c">THPT chuyên Lê Hồng Phong</text>
+        <rect x="148" y="56" width="82" height="32" rx="6" fill="#1c2c4c"/>
+        <text x="189" y="77" font-family="Be Vietnam Pro, sans-serif" font-size="11" font-weight="600" fill="#fdfaf3" text-anchor="middle">Nhà xe ①</text>
+        <!-- KHTN -->
+        <rect x="14" y="110" width="226" height="126" rx="10" fill="#dfe7f3"/>
+        <text x="28" y="140" font-family="Playfair Display, serif" font-size="16" font-weight="700" fill="#1c2c4c">ĐH Khoa học Tự nhiên</text>
+        <text x="28" y="158" font-family="Be Vietnam Pro, sans-serif" font-size="11" fill="#5b6a86">Khu chụp ảnh tốt nghiệp</text>
+        <rect x="240" y="168" width="10" height="38" rx="2" fill="#b88a55"/>
+        <g transform="translate(224 162)">
+          <path d="M0 28 C -12 14 -12 1 0 -3 C 12 1 12 14 0 28 Z" fill="#c24b3a"/>
+          <circle cx="0" cy="8" r="4" fill="#ffffff"/>
         </g>
-        <text x="300" y="190" font-family="Be Vietnam Pro, sans-serif" font-size="12" font-weight="600" fill="#f2e9d8" text-anchor="end">Cổng chính 227</text>
-        <!-- compass -->
-        <g transform="translate(470 270)" font-family="Be Vietnam Pro, sans-serif">
-          <text x="0" y="-6" font-size="11" fill="#8fb3c7" text-anchor="middle">B</text>
-          <path d="M0 -2 L5 12 L0 9 L-5 12 Z" fill="#8fb3c7"/>
+        <text x="232" y="224" font-family="Be Vietnam Pro, sans-serif" font-size="11" font-weight="600" fill="#1c2c4c" text-anchor="end">Cổng 227</text>
+        <path d="M212 92 C 236 112 242 140 244 166" stroke="#b88a55" stroke-width="2.5" fill="none" stroke-dasharray="2 6" stroke-linecap="round"/>
+        <!-- Nowzone -->
+        <rect x="318" y="34" width="110" height="112" rx="10" fill="#ebe3d3"/>
+        <text x="373" y="72" font-family="Be Vietnam Pro, sans-serif" font-size="13" font-weight="600" fill="#1c2c4c" text-anchor="middle">Nowzone</text>
+        <rect x="334" y="90" width="78" height="32" rx="6" fill="none" stroke="#1c2c4c" stroke-width="1.5"/>
+        <text x="373" y="111" font-family="Be Vietnam Pro, sans-serif" font-size="11" font-weight="600" fill="#1c2c4c" text-anchor="middle">Nhà xe ②</text>
+        <!-- footbridge -->
+        <rect x="244" y="178" width="74" height="13" rx="3" fill="#6f93cf"/>
+        <g stroke="#ffffff" stroke-width="1.5">
+          <line x1="256" y1="178" x2="256" y2="191"/><line x1="268" y1="178" x2="268" y2="191"/><line x1="280" y1="178" x2="280" y2="191"/><line x1="292" y1="178" x2="292" y2="191"/><line x1="304" y1="178" x2="304" y2="191"/>
         </g>
+        <text x="373" y="190" font-family="Be Vietnam Pro, sans-serif" font-size="11" font-weight="600" fill="#1c2c4c" text-anchor="middle">Cầu đi bộ</text>
+        <path d="M373 124 C 373 150 350 170 320 182" stroke="#b88a55" stroke-width="2.5" fill="none" stroke-dasharray="2 6" stroke-linecap="round"/>
+        <text x="318" y="288" font-family="Be Vietnam Pro, sans-serif" font-size="10" fill="#5b6a86">··· đường đi bộ</text>
       </svg>
-      <div class="map-note">Sơ đồ minh họa, không theo tỉ lệ. Bấm “Mở Google Maps” để xem đường đi thật.</div>
+      <div class="map-note">Sơ đồ minh họa, không theo tỉ lệ.</div>
 
       <div class="actions">
-        <a class="btn" id="mapsBtn" href="https://www.google.com/maps/search/?api=1&query=Tr%C6%B0%E1%BB%9Dng%20%C4%90%E1%BA%A1i%20h%E1%BB%8Dc%20Khoa%20h%E1%BB%8Dc%20T%E1%BB%B1%20nhi%C3%AAn%20227%20Nguy%E1%BB%85n%20V%C4%83n%20C%E1%BB%AB%20Qu%E1%BA%ADn%205" target="_blank" rel="noopener">Mở Google Maps</a>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Tr%C6%B0%E1%BB%9Dng%20%C4%90%E1%BA%A1i%20h%E1%BB%8Dc%20Khoa%20h%E1%BB%8Dc%20T%E1%BB%B1%20nhi%C3%AAn%20227%20Nguy%E1%BB%85n%20V%C4%83n%20C%E1%BB%AB" target="_blank" rel="noopener">Mở Google Maps</a>
         <button class="btn ghost" type="button" data-copy="#addr">Chép địa chỉ</button>
       </div>
-    </div>
 
-    <ol class="steps">
-      <li><i>1</i><p><b>Đặt điểm đến</b> là “Trường ĐH Khoa học Tự nhiên, 227 Nguyễn Văn Cừ” trên Google Maps, Grab hoặc Be.</p></li>
-      <li><i>2</i><p><b>Vào cổng chính</b> số 227 trên đường Nguyễn Văn Cừ, gần góc An Dương Vương. Đi xe máy thì gửi xe ở bãi giữ xe trong trường.</p></li>
-      <li><i>3</i><p><b>Ghé lúc nào cũng được</b> trong khoảng 10:30 – 12:00, mình chụp ảnh tốt nghiệp trong khuôn viên trường suốt thời gian đó.</p></li>
-      <li><i>4</i><p><b>Không tìm thấy?</b> Tới cổng thì gọi cho mình, mình ra đón.</p></li>
-    </ol>
-  </section>
-
-  <section aria-labelledby="h-contact">
-    <div class="label">Liên hệ</div>
-    <h2 id="h-contact">Tới cổng thì gọi mình nhé</h2>
-    <div class="contact">
-      <div class="phone" id="phone" data-f="phone">0901 234 567</div>
-      <div class="actions">
-        <button class="btn" type="button" data-copy="#phone">Chép số điện thoại</button>
-        <a class="btn ghost" id="zaloBtn" href="https://zalo.me/0901234567" target="_blank" rel="noopener">Nhắn Zalo</a>
+      <div class="park">
+        <h3>Gửi xe ở đâu?</h3>
+        <div class="opt">
+          <span class="tag">① Nên gửi ở đây</span>
+          <strong>Nhà xe trường THPT chuyên Lê Hồng Phong</strong>
+          <p>Trường Lê Hồng Phong nằm sát bên KHTN, cùng phía đường Nguyễn Văn Cừ. Gửi xe xong đi bộ vài bước là tới cổng 227.</p>
+        </div>
+        <div class="opt">
+          <span class="tag">② Nếu nhà xe Lê Hồng Phong đã đông</span>
+          <strong>Nhà xe Nowzone, bên kia đường</strong>
+          <p>Gửi xe ở Nowzone, rồi đi cầu đi bộ băng qua đường Nguyễn Văn Cừ sang phía trường KHTN.</p>
+        </div>
       </div>
-    </div>
-  </section>
+      <p class="tip"><b>Ghé lúc nào cũng được</b> trong khoảng 10:30 – 12:00, mình chụp ảnh tốt nghiệp trong khuôn viên trường suốt thời gian đó.</p>
+    </section>
 
-  <footer>
-    <div class="script">Một chặng đường khép lại, một hành trình mới mở ra.</div>
-    <p>Rất mong có bạn cùng mình đánh dấu ngày này.</p>
-  </footer>
+    <!-- Countdown -->
+    <section class="center" aria-label="Đếm ngược">
+      <div class="label">Đếm ngược đến ngày tốt nghiệp</div>
+      <div class="countdown">
+        <div><b id="cD">--</b><span>Ngày</span></div>
+        <div><b id="cH">--</b><span>Giờ</span></div>
+        <div><b id="cM">--</b><span>Phút</span></div>
+        <div><b id="cS">--</b><span>Giây</span></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="center" aria-labelledby="h-contact">
+      <div class="label">Liên hệ</div>
+      <h2 id="h-contact">Tới cổng 227 thì gọi mình nhé</h2>
+      <div class="phone" id="phone">0357 115 327</div>
+      <div class="actions" style="justify-content:center;width:100%">
+        <button class="btn" type="button" data-copy="#phone">Chép số điện thoại</button>
+      </div>
+    </section>
+  </div>
 </main>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
-  // ===== Edit your details here =====
-  const CONFIG = {
-    name: "Nguyễn Thành Thái",
-    degree: "Tân cử nhân ngành Công nghệ Thông tin",
-    date: "2026-12-06T10:30:00+07:00",
-    weekday: "Chủ Nhật",
-    time: "10:30 – 12:00",
-    hall: "Cơ sở Nguyễn Văn Cừ, Quận 5",
-    phone: "0901 234 567"
-  };
-  // ==================================
+  // Event start (Vietnam time)
+  const EVENT = new Date("2026-12-06T10:30:00+07:00");
 
-  document.querySelectorAll("[data-f]").forEach(el => {
-    const v = CONFIG[el.dataset.f]; if (v) el.textContent = v;
-  });
-  const digits = CONFIG.phone.replace(/\D/g, "");
-  document.getElementById("zaloBtn").href = "https://zalo.me/" + digits;
-
-  const when = new Date(CONFIG.date);
-  const vn = new Intl.DateTimeFormat("vi-VN", { timeZone: "Asia/Ho_Chi_Minh", day: "2-digit", month: "numeric", year: "numeric" }).formatToParts(when);
-  const part = t => vn.find(p => p.type === t)?.value;
-  document.getElementById("dDay").textContent = part("day");
-  document.getElementById("dMonth").textContent = "Tháng " + part("month") + " · " + part("year");
+  // Month calendar, Monday first, with a heart on the event day
+  (function calendar() {
+    const y = 2026, m = 11, day = 6;
+    const grid = document.getElementById("calGrid");
+    const dows = ["T2","T3","T4","T5","T6","T7","CN"];
+    let html = dows.map(d => '<div class="dow">' + d + '</div>').join("");
+    const first = (new Date(y, m, 1).getDay() + 6) % 7;
+    const days = new Date(y, m + 1, 0).getDate();
+    for (let i = 0; i < first; i++) html += '<div class="d"></div>';
+    for (let d = 1; d <= days; d++) {
+      html += d === day
+        ? '<div class="d on"><svg viewBox="0 0 34 32" aria-hidden="true"><use href="#heart"/></svg><span>' + d + '</span></div>'
+        : '<div class="d">' + d + '</div>';
+    }
+    grid.innerHTML = html;
+  })();
 
   function tick() {
-    let s = Math.max(0, Math.floor((when - Date.now()) / 1000));
+    let s = Math.max(0, Math.floor((EVENT - Date.now()) / 1000));
     const d = Math.floor(s / 86400); s -= d * 86400;
     const h = Math.floor(s / 3600); s -= h * 3600;
-    const m = Math.floor(s / 60);
+    const m = Math.floor(s / 60); s -= m * 60;
     document.getElementById("cD").textContent = d;
     document.getElementById("cH").textContent = String(h).padStart(2, "0");
     document.getElementById("cM").textContent = String(m).padStart(2, "0");
+    document.getElementById("cS").textContent = String(s).padStart(2, "0");
   }
-  tick(); setInterval(tick, 30000);
+  tick(); setInterval(tick, 1000);
 
   const cover = document.getElementById("cover");
   document.getElementById("open").addEventListener("click", () => {
     cover.classList.add("gone");
-    setTimeout(() => { cover.hidden = true; }, 750);
+    setTimeout(() => { cover.hidden = true; }, 650);
   });
 
   const toast = document.getElementById("toast");
