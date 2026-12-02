@@ -30,36 +30,36 @@
   * { box-sizing: border-box; }
   html, body { background: var(--page); color: var(--ink); }
   body {
-    font-family: var(--f-body); font-size: 15px; line-height: 1.6;
+    font-family: var(--f-body); font-size: 17px; line-height: 1.6;
     padding-left: max(16px, env(safe-area-inset-left, 0px));
     padding-right: max(16px, env(safe-area-inset-right, 0px));
     padding-block: 24px 40px;
   }
   .card {
-    max-width: 440px; margin: 0 auto; background: var(--card);
+    max-width: 600px; margin: 0 auto; position: relative; z-index: 2; background: var(--card);
     border-radius: 18px; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,.35);
   }
 
   /* ---------- Header band ---------- */
-  .top { position: relative; background: var(--card-top); text-align: center; padding: 48px 20px 40px; border-bottom: 1px solid var(--rule); }
-  .script { font-family: var(--f-script); color: var(--gold); font-size: 2.1rem; line-height: 1.1; }
-  .script.small { font-size: 1.6rem; }
-  .event { font-family: var(--f-display); font-weight: 600; font-size: 1.85rem; letter-spacing: .02em; text-transform: uppercase; line-height: 1.2; }
-  .name { font-family: var(--f-display); font-weight: 700; font-size: clamp(2.3rem, 11vw, 3.1rem); letter-spacing: .05em; text-transform: uppercase; line-height: 1.1; margin-top: 18px; text-wrap: balance; }
+  .top { position: relative; background: var(--card-top); text-align: center; padding: 52px 24px 44px; border-bottom: 1px solid var(--rule); }
+  .script { font-family: var(--f-script); color: var(--gold); font-size: clamp(2.2rem, 8vw, 2.8rem); line-height: 1.1; }
+  .script.small { font-size: clamp(1.7rem, 6vw, 2.1rem); }
+  .event { font-family: var(--f-display); font-weight: 600; font-size: clamp(1.9rem, 7vw, 2.5rem); letter-spacing: .02em; text-transform: uppercase; line-height: 1.2; }
+  .name { font-family: var(--f-display); font-weight: 700; font-size: clamp(2.6rem, 12vw, 3.9rem); letter-spacing: .05em; text-transform: uppercase; line-height: 1.1; margin-top: 18px; text-wrap: balance; }
 
   /* ---------- Sections ---------- */
-  .body { padding: 34px 22px 36px; display: grid; gap: 40px; }
+  .body { padding: 40px 26px 44px; display: grid; gap: 40px; }
   .label { font-size: .68rem; letter-spacing: .28em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
   .icon { width: 22px; height: 22px; color: var(--ink); }
   .center { text-align: center; display: grid; justify-items: center; gap: 4px; }
 
   .when { display: grid; grid-template-columns: 1fr 1px 1fr; align-items: start; }
   .when .sep { background: var(--rule); align-self: stretch; }
-  .when .big { font-weight: 700; font-size: 1.6rem; line-height: 1.15; font-variant-numeric: tabular-nums; }
-  .when .mid { font-weight: 500; font-size: 1.15rem; }
+  .when .big { font-weight: 700; font-size: clamp(1.7rem, 6.5vw, 2.2rem); line-height: 1.15; font-variant-numeric: tabular-nums; }
+  .when .mid { font-weight: 500; font-size: 1.3rem; }
 
   .cal {
-    position: relative; width: 100%; max-width: 350px; margin: 14px auto 0; padding: 26px 16px 18px;
+    position: relative; width: 100%; max-width: 460px; margin: 14px auto 0; padding: 26px 16px 18px;
     background: linear-gradient(180deg, #fffdf8, #f9f2e5); border: 1px solid #d9c6a5; border-radius: 20px;
     box-shadow: 0 0 0 5px var(--card), 0 0 0 6px #e6d6ba, 0 14px 30px rgba(28,44,76,.10);
   }
@@ -83,7 +83,7 @@
   .cal .note { text-align: center; margin: 12px 0 0; font-family: var(--f-script); color: var(--ink); font-size: 1.6rem; }
   @keyframes beat { 0%, 100% { transform: scale(1); } 15% { transform: scale(1.12); } 30% { transform: scale(1); } 45% { transform: scale(1.08); } }
 
-  h2 { font-family: var(--f-display); font-weight: 700; font-size: 1.45rem; margin: 2px 0 0; text-wrap: balance; }
+  h2 { font-family: var(--f-display); font-weight: 700; font-size: clamp(1.6rem, 6vw, 2rem); margin: 2px 0 0; text-wrap: balance; }
   .addr { color: var(--ink-soft); margin: 0; }
   .map { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--rule); margin-top: 14px; }
   .map-note { font-size: .74rem; color: var(--ink-soft); margin-top: 6px; text-align: center; }
@@ -111,10 +111,10 @@
 
   .countdown { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; width: 100%; margin-top: 10px; }
   .countdown div { border: 1px solid var(--rule); border-radius: 14px; padding: 14px 2px 10px; background: #fff; min-width: 0; }
-  .countdown b { display: block; font-family: var(--f-display); font-weight: 700; font-size: clamp(2rem, 9vw, 2.6rem); line-height: 1.05; font-variant-numeric: tabular-nums; }
+  .countdown b { display: block; font-family: var(--f-display); font-weight: 700; font-size: clamp(2.2rem, 10vw, 3.2rem); line-height: 1.05; font-variant-numeric: tabular-nums; }
   .countdown span { font-size: .76rem; color: var(--ink-soft); }
 
-  .phone { font-family: var(--f-display); font-weight: 700; font-size: 1.8rem; letter-spacing: .04em; user-select: all; font-variant-numeric: tabular-nums; }
+  .phone { font-family: var(--f-display); font-weight: 700; font-size: clamp(2rem, 8vw, 2.5rem); letter-spacing: .04em; user-select: all; font-variant-numeric: tabular-nums; }
 
   /* ---------- Cover ---------- */
   .cover {
@@ -127,6 +127,25 @@
   .cover .top { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 60px 20px; }
   .cover .name { margin-top: 6px; }
   .cover .btn { margin-top: 28px; box-shadow: 0 10px 20px rgba(28,44,76,.25); }
+
+  /* fan decorations: Portugal #7 */
+  .crown { width: 54px; height: auto; display: block; margin: 0 auto -6px; }
+  .side { position: fixed; top: 0; bottom: 0; z-index: 25; pointer-events: none; display: none;
+          width: calc((100vw - 600px) / 2); flex-direction: column; align-items: center; justify-content: center; gap: 4vh; }
+  .side.left { left: 0; } .side.right { right: 0; }
+  .side .jersey { width: min(190px, 70%); height: auto; filter: drop-shadow(0 12px 18px rgba(0,0,0,.4)); }
+  .side .ball { width: min(70px, 30%); height: auto; }
+  .side .crown { width: min(90px, 36%); margin: 0; }
+  .side .siu { font-family: var(--f-script); color: #e8c46a; font-size: clamp(2rem, 3.2vw, 3rem); transform: rotate(-8deg); }
+  .side.right .siu { transform: rotate(8deg); }
+  .side .flag { display: flex; width: min(120px, 50%); height: 10px; border-radius: 5px; overflow: hidden; }
+  .side .flag i { flex: 2; background: #046a38; } .side .flag i + i { flex: 3; background: #da291c; }
+  @media (min-width: 960px) { .side { display: flex; } }
+  .fanrow { display: flex; justify-content: center; align-items: center; gap: 14px; margin-top: 18px; }
+  .fanrow .jersey { width: 74px; height: auto; }
+  .fanrow .ball { width: 34px; height: auto; }
+  .fanrow .siu { font-family: var(--f-script); color: #c8102e; font-size: 2rem; }
+  @media (min-width: 960px) { .fanrow { display: none; } }
 
   .toast {
     position: fixed; left: 50%; bottom: calc(env(safe-area-inset-bottom,0px) + 20px); transform: translate(-50%, 20px);
@@ -143,6 +162,26 @@
 <!-- Shared drawings -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
+    <symbol id="crownI" viewBox="0 0 64 44">
+      <path d="M4 14 L18 26 L32 6 L46 26 L60 14 L54 38 L10 38 Z" fill="#e8c46a" stroke="#b88a2e" stroke-width="1.5" stroke-linejoin="round"/>
+      <rect x="10" y="38" width="44" height="5" rx="2" fill="#b88a2e"/>
+      <circle cx="4" cy="13" r="3.5" fill="#e8c46a"/><circle cx="32" cy="5" r="3.5" fill="#e8c46a"/><circle cx="60" cy="13" r="3.5" fill="#e8c46a"/>
+      <circle cx="32" cy="29" r="3" fill="#c8102e"/><circle cx="20" cy="31" r="2.2" fill="#046a38"/><circle cx="44" cy="31" r="2.2" fill="#046a38"/>
+    </symbol>
+    <symbol id="jerseyI" viewBox="0 0 120 112">
+      <path d="M32 8 L48 3 C 52 11 68 11 72 3 L88 8 L116 30 L101 50 L90 42 L90 108 L30 108 L30 42 L19 50 L4 30 Z" fill="#c8102e"/>
+      <path d="M4 30 L19 50 L30 42 L30 30 L22 17 Z" fill="#046a38"/>
+      <path d="M116 30 L101 50 L90 42 L90 30 L98 17 Z" fill="#046a38"/>
+      <path d="M48 3 C 52 11 68 11 72 3 L76 5 C 70 16 50 16 44 5 Z" fill="#046a38"/>
+      <text x="60" y="38" font-family="Quicksand, sans-serif" font-weight="700" font-size="11" fill="#f6e3a1" text-anchor="middle" letter-spacing="1">THÀNH THÁI</text>
+      <text x="60" y="94" font-family="Playfair Display, serif" font-weight="700" font-size="54" fill="#f6e3a1" text-anchor="middle">7</text>
+    </symbol>
+    <symbol id="ballI" viewBox="0 0 64 64">
+      <circle cx="32" cy="32" r="30" fill="#ffffff" stroke="#1c2c4c" stroke-width="2"/>
+      <path d="M32 20 L43 28 L39 41 L25 41 L21 28 Z" fill="#1c2c4c"/>
+      <path d="M32 20 L32 3 M43 28 L59 23 M39 41 L49 55 M25 41 L15 55 M21 28 L5 23" stroke="#1c2c4c" stroke-width="2"/>
+      <path d="M24 4 L32 3 L40 4 L32 9 Z M58 18 L60 26 L55 28 Z M6 18 L4 26 L9 28 Z" fill="#1c2c4c"/>
+    </symbol>
     <symbol id="flourish" viewBox="0 0 40 40">
       <path d="M3 37 C 3 18 18 3 37 3" stroke="currentColor" stroke-width="1.3" fill="none"/>
       <path d="M3 26 C 9 25 13 20 11 15 C 9 11 4 12 5 16" stroke="currentColor" stroke-width="1.1" fill="none"/>
@@ -155,6 +194,21 @@
   </defs>
 </svg>
 
+<div class="side left" aria-hidden="true">
+  <svg class="crown" viewBox="0 0 64 44"><use href="#crownI"/></svg>
+  <svg class="jersey" viewBox="0 0 120 112"><use href="#jerseyI"/></svg>
+  <div class="flag"><i></i><i></i></div>
+  <div class="siu">Siuuu!</div>
+  <svg class="ball" viewBox="0 0 64 64"><use href="#ballI"/></svg>
+</div>
+<div class="side right" aria-hidden="true">
+  <svg class="crown" viewBox="0 0 64 44"><use href="#crownI"/></svg>
+  <svg class="jersey" viewBox="0 0 120 112"><use href="#jerseyI"/></svg>
+  <div class="flag"><i></i><i></i></div>
+  <div class="siu">Siuuu!</div>
+  <svg class="ball" viewBox="0 0 64 64"><use href="#ballI"/></svg>
+</div>
+
 <!-- Cover (before opening) -->
 <div class="cover" id="cover">
   <div class="card">
@@ -162,6 +216,7 @@
       <div class="script">Thư mời tham dự</div>
       <div class="event">Lễ Tốt Nghiệp</div>
       <div class="script small">của</div>
+      <svg class="crown" viewBox="0 0 64 44" aria-hidden="true"><use href="#crownI"/></svg>
       <div class="name">Nguyễn Thành Thái</div>
       <button class="btn" id="open" type="button">Mở thiệp <span aria-hidden="true">→</span></button>
     </div>
@@ -173,7 +228,9 @@
     <div class="script">Thư mời tham dự</div>
     <div class="event">Lễ Tốt Nghiệp</div>
     <div class="script small">của</div>
+    <svg class="crown" viewBox="0 0 64 44" aria-hidden="true"><use href="#crownI"/></svg>
     <div class="name">Thành Thái</div>
+    <div class="fanrow" aria-hidden="true"><svg class="ball" viewBox="0 0 64 64"><use href="#ballI"/></svg><svg class="jersey" viewBox="0 0 120 112"><use href="#jerseyI"/></svg><span class="siu">Siuuu!</span></div>
   </header>
 
   <div class="body">
