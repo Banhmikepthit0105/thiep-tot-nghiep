@@ -119,7 +119,7 @@
 
   .hero-phone { display: inline-flex; align-items: center; gap: 10px; margin-top: 18px; padding: 10px 22px; border-radius: 999px;
     background: var(--ink); color: var(--card); text-decoration: none; font-family: var(--f-display); font-weight: 700;
-    font-size: clamp(1.5rem, 6.5vw, 2rem); letter-spacing: .04em; font-variant-numeric: tabular-nums; box-shadow: 0 8px 18px rgba(28,44,76,.2); }
+    font-size: clamp(1.5rem, 6.5vw, 2rem); letter-spacing: .04em; font-variant-numeric: tabular-nums; user-select: all; cursor: text; box-shadow: 0 8px 18px rgba(28,44,76,.2); }
   .hero-phone svg { width: .85em; height: .85em; color: var(--gold); }
   .hero-note { margin-top: 8px; color: var(--ink-soft); font-size: 1rem; }
   .phone { font-family: var(--f-display); font-weight: 700; font-size: clamp(2rem, 8vw, 2.5rem); letter-spacing: .04em; user-select: all; font-variant-numeric: tabular-nums; }
@@ -185,10 +185,10 @@
     <div class="event">Lễ Tốt Nghiệp</div>
     <div class="script small">của</div>
     <div class="name">Thành Thái</div>
-    <a class="hero-phone" href="tel:0357115327" aria-label="Gọi Thành Thái: 0357 115 327">
+    <div class="hero-phone">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>
       <span id="phone">0357 115 327</span>
-    </a>
+    </div>
     <div class="hero-note">Tới cổng thì gọi mình nhé</div>
   </header>
 
