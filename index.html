@@ -86,6 +86,7 @@
   @keyframes beat { 0%, 100% { transform: scale(1); } 15% { transform: scale(1.12); } 30% { transform: scale(1); } 45% { transform: scale(1.08); } }
 
   h2 { font-family: var(--f-display); font-weight: 700; font-size: clamp(1.6rem, 6vw, 2rem); margin: 2px 0 0; text-wrap: balance; }
+  .school-logo { width: 110px; height: auto; margin-bottom: 6px; }
   .addr { color: var(--ink-soft); margin: 0; }
   .map { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--rule); margin-top: 14px; }
   .map-note { font-size: .74rem; color: var(--ink-soft); margin-top: 6px; text-align: center; }
@@ -227,54 +228,67 @@
     <!-- Place & directions -->
     <section aria-labelledby="h-way">
       <div class="center">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        <img class="school-logo" src="https://hcmus.edu.vn/wp-content/uploads/2023/04/Logo-chinh-e1681638380305.png" alt="Logo Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM" width="110" height="90" onerror="this.hidden=true">
         <div class="label">Địa điểm</div>
         <h2 id="h-way">Trường Đại học Khoa học Tự nhiên</h2>
         <p class="addr" id="addr">227 Nguyễn Văn Cừ, phường Chợ Quán, TP. Hồ Chí Minh</p>
       </div>
 
-      <svg class="map" viewBox="0 0 440 340" role="img" aria-label="Sơ đồ: dọc đường Nguyễn Văn Cừ từ bắc xuống nam là trường Lê Hồng Phong, Đại học Khoa học Tự nhiên, Đại học Sư phạm rồi tới đường An Dương Vương; Nowzone ở bên kia đường đối diện Lê Hồng Phong, có cầu đi bộ qua đường">
-        <rect width="440" height="340" fill="#f4eee2"/>
-        <!-- Nguyen Van Cu (north at top) -->
-        <rect x="250" y="0" width="58" height="340" fill="#ffffff"/>
-        <line x1="279" y1="0" x2="279" y2="340" stroke="#d9cdb6" stroke-width="2" stroke-dasharray="10 8"/>
-        <text x="293" y="250" transform="rotate(90 293 250)" font-family="Quicksand, sans-serif" font-size="11" fill="#5b6a86" text-anchor="middle">Nguyễn Văn Cừ</text>
-        <!-- An Duong Vuong, meets NVC from the south-west -->
-        <path d="M0 322 L250 282 L250 306 L0 346 Z" fill="#ffffff"/>
-        <text x="110" y="318" transform="rotate(-9 110 318)" font-family="Quicksand, sans-serif" font-size="11" fill="#5b6a86" text-anchor="middle">An Dương Vương</text>
-        <!-- Le Hong Phong (north) -->
-        <rect x="14" y="12" width="228" height="92" rx="10" fill="#ebe3d3"/>
-        <text x="28" y="38" font-family="Quicksand, sans-serif" font-size="12" font-weight="700" fill="#1c2c4c">THPT chuyên Lê Hồng Phong</text>
-        <rect x="140" y="58" width="92" height="34" rx="8" fill="#1c2c4c"/>
-        <text x="186" y="80" font-family="Quicksand, sans-serif" font-size="13" font-weight="700" fill="#fdfaf3" text-anchor="middle">Nhà xe 1</text>
-        <!-- KHTN -->
-        <rect x="14" y="112" width="228" height="112" rx="10" fill="#dfe7f3"/>
-        <text x="28" y="140" font-family="Playfair Display, serif" font-size="15" font-weight="700" fill="#1c2c4c">ĐH Khoa học Tự nhiên</text>
-        <text x="28" y="158" font-family="Quicksand, sans-serif" font-size="11" fill="#5b6a86">Khu chụp ảnh tốt nghiệp</text>
-        <rect x="240" y="176" width="10" height="34" rx="2" fill="#b88a55"/>
-        <g transform="translate(226 168)">
+      <svg class="map" viewBox="0 0 440 450" role="img" aria-label="Sơ đồ theo tỉ lệ gần đúng: cầu đi bộ nằm ngang trường Lê Hồng Phong; Trường Đại học Khoa học Tự nhiên ở phía nam Lê Hồng Phong, cùng bên đường Nguyễn Văn Cừ; TTTM Nowzone ở bên kia đường, phía bắc, cách cầu đi bộ khoảng 150 mét">
+        <rect width="440" height="450" fill="#f4eee2"/>
+        <!-- Nguyen Van Cu, north at top -->
+        <rect x="250" y="0" width="58" height="450" fill="#ffffff"/>
+        <line x1="279" y1="0" x2="279" y2="450" stroke="#d9cdb6" stroke-width="2" stroke-dasharray="10 8"/>
+        <text x="293" y="300" transform="rotate(90 293 300)" font-family="Quicksand, sans-serif" font-size="11" fill="#5b6a86" text-anchor="middle">Nguyễn Văn Cừ</text>
+        <!-- An Duong Vuong -->
+        <path d="M0 440 L250 404 L250 428 L0 464 Z" fill="#ffffff"/>
+        <text x="110" y="440" transform="rotate(-8 110 440)" font-family="Quicksand, sans-serif" font-size="11" fill="#5b6a86" text-anchor="middle">An Dương Vương</text>
+
+        <!-- West side, north to south -->
+        <rect x="14" y="112" width="228" height="104" rx="10" fill="#ebe3d3"/>
+        <text x="28" y="136" font-family="Quicksand, sans-serif" font-size="12" font-weight="700" fill="#1c2c4c">THPT chuyên Lê Hồng Phong</text>
+        <rect x="140" y="160" width="92" height="34" rx="8" fill="#1c2c4c"/>
+        <text x="186" y="182" font-family="Quicksand, sans-serif" font-size="13" font-weight="700" fill="#fdfaf3" text-anchor="middle">Nhà xe 1</text>
+
+        <rect x="14" y="224" width="228" height="126" rx="10" fill="#dfe7f3"/>
+        <text x="28" y="250" font-family="Playfair Display, serif" font-size="14" font-weight="700" fill="#1c2c4c">Trường Đại học</text>
+        <text x="28" y="268" font-family="Playfair Display, serif" font-size="14" font-weight="700" fill="#1c2c4c">Khoa học Tự nhiên</text>
+        <text x="28" y="286" font-family="Quicksand, sans-serif" font-size="11" fill="#5b6a86">Khu chụp ảnh tốt nghiệp</text>
+        <rect x="240" y="272" width="10" height="34" rx="2" fill="#b88a55"/>
+        <g transform="translate(226 264)">
           <path d="M0 28 C -12 14 -12 1 0 -3 C 12 1 12 14 0 28 Z" fill="#c24b3a"/>
           <circle cx="0" cy="8" r="4" fill="#ffffff"/>
         </g>
-        <text x="232" y="214" font-family="Quicksand, sans-serif" font-size="11" font-weight="700" fill="#1c2c4c" text-anchor="end">Cổng trường</text>
-        <!-- DH Su pham (between KHTN and An Duong Vuong) -->
-        <rect x="14" y="232" width="228" height="40" rx="8" fill="#ebe3d3"/>
-        <text x="28" y="257" font-family="Quicksand, sans-serif" font-size="11" fill="#5b6a86">ĐH Sư phạm TP.HCM</text>
-        <!-- walk: LHP parking -> school gate along the sidewalk -->
-        <path d="M232 92 C 244 110 245 150 245 174" stroke="#b88a55" stroke-width="2.5" fill="none" stroke-dasharray="2 6" stroke-linecap="round"/>
-        <!-- Nowzone, opposite Le Hong Phong -->
-        <rect x="318" y="12" width="110" height="92" rx="10" fill="#ebe3d3"/>
-        <text x="373" y="38" font-family="Quicksand, sans-serif" font-size="12" font-weight="700" fill="#1c2c4c" text-anchor="middle">TTTM Nowzone</text>
-        <rect x="327" y="56" width="92" height="34" rx="8" fill="none" stroke="#1c2c4c" stroke-width="1.6"/>
-        <text x="373" y="78" font-family="Quicksand, sans-serif" font-size="13" font-weight="700" fill="#1c2c4c" text-anchor="middle">Nhà xe 2</text>
-        <!-- footbridge across NVC -->
-        <rect x="242" y="106" width="78" height="13" rx="3" fill="#6f93cf"/>
+        <text x="232" y="322" font-family="Quicksand, sans-serif" font-size="11" font-weight="700" fill="#1c2c4c" text-anchor="end">Cổng trường</text>
+
+        <rect x="14" y="358" width="228" height="38" rx="8" fill="#ebe3d3"/>
+        <text x="28" y="382" font-family="Quicksand, sans-serif" font-size="11" fill="#5b6a86">ĐH Sư phạm TP.HCM</text>
+
+        <!-- East side -->
+        <rect x="318" y="14" width="110" height="62" rx="10" fill="#ebe3d3"/>
+        <text x="373" y="34" font-family="Quicksand, sans-serif" font-size="12" font-weight="700" fill="#1c2c4c" text-anchor="middle">TTTM Nowzone</text>
+        <rect x="329" y="42" width="88" height="26" rx="7" fill="none" stroke="#1c2c4c" stroke-width="1.6"/>
+        <text x="373" y="60" font-family="Quicksand, sans-serif" font-size="12" font-weight="700" fill="#1c2c4c" text-anchor="middle">Nhà xe 2</text>
+        <rect x="318" y="84" width="110" height="70" rx="10" fill="#efe8da"/>
+        <text x="373" y="123" font-family="Quicksand, sans-serif" font-size="11" fill="#5b6a86" text-anchor="middle">KS Nikko Saigon</text>
+
+        <!-- Footbridge, level with Le Hong Phong -->
+        <rect x="242" y="164" width="78" height="13" rx="3" fill="#6f93cf"/>
         <g stroke="#ffffff" stroke-width="1.5">
-          <line x1="254" y1="106" x2="254" y2="119"/><line x1="266" y1="106" x2="266" y2="119"/><line x1="278" y1="106" x2="278" y2="119"/><line x1="290" y1="106" x2="290" y2="119"/><line x1="302" y1="106" x2="302" y2="119"/>
+          <line x1="254" y1="164" x2="254" y2="177"/><line x1="266" y1="164" x2="266" y2="177"/><line x1="278" y1="164" x2="278" y2="177"/><line x1="290" y1="164" x2="290" y2="177"/><line x1="302" y1="164" x2="302" y2="177"/>
         </g>
-        <text x="373" y="132" font-family="Quicksand, sans-serif" font-size="11" font-weight="700" fill="#1c2c4c" text-anchor="middle">Cầu đi bộ</text>
-        <path d="M352 92 C 346 104 336 110 322 112" stroke="#b88a55" stroke-width="2.5" fill="none" stroke-dasharray="2 6" stroke-linecap="round"/>
-        <text x="318" y="330" font-family="Quicksand, sans-serif" font-size="10" fill="#5b6a86">··· đường đi bộ</text>
+        <text x="373" y="190" font-family="Quicksand, sans-serif" font-size="11" font-weight="700" fill="#1c2c4c" text-anchor="middle">Cầu đi bộ</text>
+
+        <!-- Walking routes -->
+        <path d="M232 192 C 244 210 245 246 245 270" stroke="#b88a55" stroke-width="2.5" fill="none" stroke-dasharray="2 6" stroke-linecap="round"/>
+        <path d="M322 70 C 314 100 314 140 320 168" stroke="#b88a55" stroke-width="2.5" fill="none" stroke-dasharray="2 6" stroke-linecap="round"/>
+        <path d="M244 178 C 246 200 246 240 246 268" stroke="#b88a55" stroke-width="2.5" fill="none" stroke-dasharray="2 6" stroke-linecap="round" opacity=".6"/>
+
+        <!-- scale bar -->
+        <line x1="330" y1="430" x2="408" y2="430" stroke="#5b6a86" stroke-width="2"/>
+        <line x1="330" y1="425" x2="330" y2="435" stroke="#5b6a86" stroke-width="2"/>
+        <line x1="408" y1="425" x2="408" y2="435" stroke="#5b6a86" stroke-width="2"/>
+        <text x="369" y="422" font-family="Quicksand, sans-serif" font-size="10" fill="#5b6a86" text-anchor="middle">100 m</text>
       </svg>
 
       <div class="actions">
